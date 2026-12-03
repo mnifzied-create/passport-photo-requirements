@@ -35,7 +35,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **Photo size:** 35 mm wide x 45 mm high
 - **Background:** light grey or cream for printed photos (digital photos: plain light-coloured, no patterns or textures, no objects behind you); no shadows
 - **Glasses:** only if you have to wear them
-- **Rules read:** 2026-11-05
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.nidirect.gov.uk/articles/photo-your-driving-licence>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_ni_driving_licence>
 
@@ -53,7 +53,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 
 - **Photo size:** 35 mm wide x 45 mm high
 - **Background:** plain cream or light grey, in clear contrast to the face
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.gov.uk/photos-for-passports/photo-requirements>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_passport_baby>
 

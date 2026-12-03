@@ -41,11 +41,11 @@ The background column gives the rule in the official page's terms, shortened; ea
 | Country | Document | Background | Rules read |
 |---|---|---|---|
 | South Africa | [South African passport photo](https://winphoto.io/id/za_passport) | light grey or plain cream-coloured (DHA leaflet); white at the Tokyo mission | 4 Nov 2026 |
-| United Kingdom | [UK baby passport photo](https://winphoto.io/id/uk_passport_baby) | plain cream or light grey, in clear contrast to the face | 4 Nov 2026 |
+| United Kingdom | [UK baby passport photo](https://winphoto.io/id/uk_passport_baby) | plain cream or light grey, in clear contrast to the face | 3 Dec 2026 |
 | United Kingdom | [UK Blue Badge photo](https://winphoto.io/id/uk_blue_badge) | light grey or cream (the regulations); the online service asks for a plain, light background with no objects behind you, a light grey or cream wall working best; strong definition between face and background | 18 Nov 2026 |
 | United Kingdom | [UK driving licence photo](https://winphoto.io/id/uk_driving_licence) | plain cream or light grey, in clear contrast to the face; no shadows behind you (GOV.UK passport photo rules, linked from DVLA's pages) | 18 Nov 2026 |
 | United Kingdom | [UK passport photo size](https://winphoto.io/id/uk_passport_print) | plain cream or light grey, in clear contrast to the face | 3 Dec 2026 |
-| United Kingdom (Northern Ireland) | [Northern Ireland driving licence photo](https://winphoto.io/id/uk_ni_driving_licence) | light grey or cream for printed photos (digital photos: plain light-coloured, no patterns or textures, no objects behind you); no shadows | 5 Nov 2026 |
+| United Kingdom (Northern Ireland) | [Northern Ireland driving licence photo](https://winphoto.io/id/uk_ni_driving_licence) | light grey or cream for printed photos (digital photos: plain light-coloured, no patterns or textures, no objects behind you); no shadows | 3 Dec 2026 |
 
 ## White or light grey (4)
 
@@ -68,15 +68,15 @@ The background column gives the rule in the official page's terms, shortened; ea
 | United States | [I-130 photo](https://winphoto.io/id/us_i130) | white to off-white | 16 Nov 2026 |
 | United States | [I-131 photo](https://winphoto.io/id/us_travel_document) | white to off-white | 16 Nov 2026 |
 | United States | [I-131A photo](https://winphoto.io/id/us_i131a) | white to off-white | 18 Nov 2026 |
-| United States | [I-485 green card photo](https://winphoto.io/id/us_i485) | white to off-white | 16 Nov 2026 |
-| United States | [N-400 photo](https://winphoto.io/id/us_n400) | white to off-white | 16 Nov 2026 |
-| United States | [N-600 photo](https://winphoto.io/id/us_n600) | white to off-white | 16 Nov 2026 |
+| United States | [I-485 green card photo](https://winphoto.io/id/us_i485) | white to off-white | 3 Dec 2026 |
+| United States | [N-400 photo](https://winphoto.io/id/us_n400) | white to off-white | 3 Dec 2026 |
+| United States | [N-600 photo](https://winphoto.io/id/us_n600) | white to off-white | 3 Dec 2026 |
 | United States | [Online passport renewal photo rejected](https://winphoto.io/id/us_passport_online) | plain white or off-white, free of shadows, textures, objects or lines | 4 Nov 2026 |
 | United States | [US baby passport photo](https://winphoto.io/id/us_passport_baby) | plain white or off-white, free of shadows, textures or objects; for a baby, a plain white or off-white sheet, or a car seat covered with one | 4 Nov 2026 |
 | United States | [US passport photo](https://winphoto.io/id/us_passport) | plain white or off-white, free of shadows, textures, objects or lines | 4 Nov 2026 |
 | United States | [US visa photo](https://winphoto.io/id/us_visa) | plain white or off-white | 4 Nov 2026 |
 | United States | [US visa photo for baby](https://winphoto.io/id/us_visa_child) | plain white or off-white; for a baby, a plain white or off-white sheet, or a car seat covered with one | 11 Nov 2026 |
-| United States | [US work permit photo](https://winphoto.io/id/us_work_permit) | white to off-white | 16 Nov 2026 |
+| United States | [US work permit photo](https://winphoto.io/id/us_work_permit) | white to off-white | 3 Dec 2026 |
 
 ## A light colour (3)
 

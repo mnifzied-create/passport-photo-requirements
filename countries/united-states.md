@@ -1,6 +1,6 @@
 # United States: passport, visa and ID photo requirements
 
-The photo rules of 22 United States documents, each read on the issuing authority's own page. Last read 2026-12-02. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 22 United States documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## ACT test registration photo (ACT Education Corp., uploaded in MyACT; prints on the admission ticket)
 
@@ -69,7 +69,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 
 - **Photo size:** 2 x 2 inches
 - **Background:** white to off-white
-- **Rules read:** 2026-11-16
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_i485>
 
@@ -99,7 +99,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 
 - **Photo size:** 2 x 2 inches
 - **Background:** white to off-white
-- **Rules read:** 2026-11-16
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/n-600>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_n600>
 
@@ -107,7 +107,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 
 - **Photo size:** 2 x 2 inches
 - **Background:** white to off-white
-- **Rules read:** 2026-11-16
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/n-400instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_n400>
 
@@ -170,7 +170,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 
 - **Photo size:** 2 x 2 inches
 - **Background:** white to off-white
-- **Rules read:** 2026-11-16
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-765instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_work_permit>
 

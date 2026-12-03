@@ -48,7 +48,7 @@ These rules allow glasses only when you need to wear them; the page for each doc
 | Turkey (Türkiye) | [Turkish passport photo](https://winphoto.io/id/tr_passport) | 12 Nov 2026 |
 | United Kingdom | [UK ETA photo](https://winphoto.io/id/uk_eta) | 2 Dec 2026 |
 | United Kingdom | [UK visa digital photo](https://winphoto.io/id/uk_visa_digital_photo) | 3 Dec 2026 |
-| United Kingdom (Northern Ireland) | [Northern Ireland driving licence photo](https://winphoto.io/id/uk_ni_driving_licence) | 5 Nov 2026 |
+| United Kingdom (Northern Ireland) | [Northern Ireland driving licence photo](https://winphoto.io/id/uk_ni_driving_licence) | 3 Dec 2026 |
 
 ## Where they are allowed
 
