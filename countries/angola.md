@@ -10,6 +10,7 @@ The photo rules of 1 Angola document, each read on the issuing authority's own p
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.sme.ao/ao/perguntas-frequentes/evisa-english-version/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ao_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ao_evisa/photo.png>
 
 ---
 

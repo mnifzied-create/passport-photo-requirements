@@ -10,6 +10,7 @@ The photo rules of 1 Oman document, each read on the issuing authority's own pag
 - **Rules read:** 2026-11-04
 - **Official source:** <https://evisa.rop.gov.om/eVisaSponsoredUnsponsored/help/en/Attach_Document_Guide/attachment_guide_en.htm>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/om_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/om_evisa/photo.png>
 
 ---
 

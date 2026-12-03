@@ -10,6 +10,7 @@ The photo rules of 1 Schengen Area document, each read on the issuing authority'
 - **Rules read:** 2026-11-04
 - **Official source:** <https://france-visas.gouv.fr/en/faq>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/schengen_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/schengen_visa/photo.png>
 
 ---
 

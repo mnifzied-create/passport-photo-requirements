@@ -11,6 +11,7 @@ The photo rules of 2 Ghana documents, each read on the issuing authority's own p
 - **Rules read:** 2026-11-04
 - **Official source:** <https://passport.mfa.gov.gh/faqs>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/gh_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/gh_passport/photo.png>
 
 ## Ghana eVisa (evisa.immigration.gov.gh) applicant photo: tourist (B2) and business (B1) visas
 
@@ -19,6 +20,7 @@ The photo rules of 2 Ghana documents, each read on the issuing authority's own p
 - **Rules read:** 2026-11-19
 - **Official source:** <https://evisa.immigration.gov.gh/applicant-guide.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/gh_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/gh_visa/photo.png>
 
 ---
 

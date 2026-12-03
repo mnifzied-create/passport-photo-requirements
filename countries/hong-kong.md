@@ -9,6 +9,7 @@ The photo rules of 2 Hong Kong documents, each read on the issuing authority's o
 - **Rules read:** 2026-11-19
 - **Official source:** <https://www.td.gov.hk/filemanager/common/td51_e-fillable_eng.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/hk_international_driving_permit>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/hk_international_driving_permit/photo.png>
 
 ## Hong Kong SAR passport photo (40 x 50 mm print, or a JPEG of at least 1200 x 1600 px for the online application)
 
@@ -19,6 +20,7 @@ The photo rules of 2 Hong Kong documents, each read on the issuing authority's o
 - **Rules read:** 2026-11-15
 - **Official source:** <https://www.immd.gov.hk/eng/residents/immigration/traveldoc/photorequirements.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/hk_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/hk_passport/photo.png>
 
 ---
 

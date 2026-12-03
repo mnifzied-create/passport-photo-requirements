@@ -9,6 +9,7 @@ The photo rules of 2 Nigeria documents, each read on the issuing authority's own
 - **Rules read:** 2026-11-05
 - **Official source:** <https://evisa.immigration.gov.ng/main.7e21c8995d415cf6ea53.js>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ng_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ng_visa/photo.png>
 
 ## Nigerian standard e-passport, online application photo upload (NIS portal, in Nigeria or abroad)
 
@@ -18,6 +19,7 @@ The photo rules of 2 Nigeria documents, each read on the issuing authority's own
 - **Rules read:** 2026-11-04
 - **Official source:** <https://passportintl.immigration.gov.ng/image-compliance>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ng_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ng_passport/photo.png>
 
 ---
 

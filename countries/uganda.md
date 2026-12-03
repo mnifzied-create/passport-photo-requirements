@@ -8,6 +8,7 @@ The photo rules of 1 Uganda document, each read on the issuing authority's own p
 - **Rules read:** 2026-12-03
 - **Official source:** <https://visas.immigration.go.ug/en.bundle.js>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ug_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ug_evisa/photo.png>
 
 ---
 

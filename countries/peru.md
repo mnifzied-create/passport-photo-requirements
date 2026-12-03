@@ -10,6 +10,7 @@ The photo rules of 1 Peru document, each read on the issuing authority's own pag
 - **Rules read:** 2026-11-04
 - **Official source:** <https://www.gob.pe/36240-solicitar-visa-de-turista-para-ingresar-al-peru?child=85093>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/pe_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/pe_visa/photo.png>
 
 ---
 

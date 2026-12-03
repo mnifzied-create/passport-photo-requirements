@@ -10,6 +10,7 @@ The photo rules of 1 Uzbekistan document, each read on the issuing authority's o
 - **Rules read:** 2026-11-04
 - **Official source:** <https://e-visa.gov.uz/assets/localization/en.json>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uz_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/uz_evisa/photo.png>
 
 ---
 

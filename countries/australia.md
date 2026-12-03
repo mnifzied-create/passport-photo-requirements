@@ -2,6 +2,8 @@
 
 The photo rules of 6 Australia documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
+[![Australia passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/australia/photo.png)](https://winphoto.io/id/country/australia)
+
 ## Australia Electronic Travel Authority (ETA, subclass 601), live photo in the app
 
 - **Rules read:** 2026-11-04
@@ -17,6 +19,7 @@ The photo rules of 6 Australia documents, each read on the issuing authority's o
 - **Rules read:** 2026-11-04
 - **Official source:** <https://immi.homeaffairs.gov.au/citizenship/photo-requirements-for-citizenship-applications>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/au_citizenship>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/au_citizenship/photo.png>
 
 ## Australian passport (printed photos)
 
@@ -26,6 +29,7 @@ The photo rules of 6 Australia documents, each read on the issuing authority's o
 - **Rules read:** 2026-11-04
 - **Official source:** <https://www.passports.gov.au/help/passport-photos>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/au_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/au_passport/photo.png>
 
 ## Australian passport for a baby or young child (printed photos)
 
@@ -34,6 +38,7 @@ The photo rules of 6 Australia documents, each read on the issuing authority's o
 - **Rules read:** 2026-11-04
 - **Official source:** <https://www.passports.gov.au/help/passport-photos>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/au_passport_baby>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/au_passport_baby/photo.png>
 
 ## Australian visa application photo (ImmiAccount digital upload; passport-size print for paper)
 
@@ -44,6 +49,7 @@ The photo rules of 6 Australia documents, each read on the issuing authority's o
 - **Rules read:** 2026-12-03
 - **Official source:** <https://immi.homeaffairs.gov.au/help-text/evidence/Pages/et-h0369.aspx>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/au_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/au_visa/photo.png>
 
 ## Australian visa photo for a baby or child (ImmiAccount digital upload; passport-size print for paper)
 
@@ -54,6 +60,7 @@ The photo rules of 6 Australia documents, each read on the issuing authority's o
 - **Rules read:** 2026-11-12
 - **Official source:** <https://immi.homeaffairs.gov.au/help-text/evidence/Pages/et-h0369.aspx>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/au_visa_child>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/au_visa_child/photo.png>
 
 ---
 

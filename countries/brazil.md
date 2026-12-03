@@ -9,6 +9,7 @@ The photo rules of 2 Brazil documents, each read on the issuing authority's own 
 - **Rules read:** 2026-11-04
 - **Official source:** <https://www.gov.br/mre/pt-br/consulado-sao-francisco/electronic-visitor-visa-e-visa>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/br_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/br_evisa/photo.png>
 
 ## Brazilian passport (passaporte comum), applied for in Brazil at the Polícia Federal
 

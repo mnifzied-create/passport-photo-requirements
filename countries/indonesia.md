@@ -10,6 +10,7 @@ The photo rules of 2 Indonesia documents, each read on the issuing authority's o
 - **Rules read:** 2026-12-03
 - **Official source:** <https://evisa.imigrasi.go.id/front/register/wna>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/id_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/id_evisa/photo.png>
 
 ## Indonesian passport (applied on M-Paspor, photo taken at the immigration office)
 

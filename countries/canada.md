@@ -2,6 +2,8 @@
 
 The photo rules of 14 Canada documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
+[![Canada passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/canada/photo.png)](https://winphoto.io/id/country/canada)
+
 ## Canada Electronic Travel Authorization (eTA), no photo
 
 - **Rules read:** 2026-11-04
@@ -16,6 +18,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_visitor_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_visitor_visa/photo.png>
 
 ## Canada firearms licence photo: Possession and Acquisition Licence (PAL), RCMP Canadian Firearms Program
 
@@ -26,6 +29,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-11-18
 - **Official source:** <https://rcmp.ca/en/firearms/licensing/photo-requirements-firearms-licence>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_firearms_licence>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_firearms_licence/photo.png>
 
 ## Canada permanent residence / permanent resident (PR) card photo
 
@@ -37,6 +41,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/card/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_pr_card>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_pr_card/photo.png>
 
 ## Canada permanent residence / permanent resident (PR) card photo for a baby or child
 
@@ -47,6 +52,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-11-15
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/card/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_pr_card_baby>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_pr_card_baby/photo.png>
 
 ## Canada study permit application photo (IRCC)
 
@@ -56,6 +62,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_study_permit>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_study_permit/photo.png>
 
 ## Canada super visa (parents and grandparents) application photo (IRCC)
 
@@ -65,6 +72,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_super_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_super_visa/photo.png>
 
 ## Canada work permit application photo (IRCC), with the International Experience Canada digital photo
 
@@ -74,6 +82,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_work_permit>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_work_permit/photo.png>
 
 ## Canadian child passport for a baby or young child (printed photos)
 
@@ -83,6 +92,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-11-04
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_passport_baby>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_passport_baby/photo.png>
 
 ## Canadian citizenship application photo (citizenship grant, proof of citizenship certificate, renunciation)
 
@@ -94,6 +104,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/citizenship-application-photograph-specifications/grant-online.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_citizenship>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_citizenship/photo.png>
 
 ## Canadian passport, in person or by mail (printed photos)
 
@@ -104,6 +115,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_passport/photo.png>
 
 ## Canadian passport, online renewal (digital photo)
 
@@ -115,6 +127,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_passport_online_renewal>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_passport_online_renewal/photo.png>
 
 ## Ontario security guard or private investigator licence (individuals), Private Security and Investigative Services: licence photo
 
@@ -126,6 +139,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-11-18
 - **Official source:** <https://www.ontario.ca/page/security-guard-or-private-investigator-licence-individuals>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_on_security_licence>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_on_security_licence/photo.png>
 
 ## Secure Certificate of Indian Status (secure status card), Indigenous Services Canada: printed photos
 
@@ -136,6 +150,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Rules read:** 2026-11-18
 - **Official source:** <https://www.sac-isc.gc.ca/eng/1333474227679/1572461782133>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_status_card>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ca_status_card/photo.png>
 
 ---
 

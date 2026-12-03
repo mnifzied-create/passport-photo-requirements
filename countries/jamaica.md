@@ -11,6 +11,7 @@ The photo rules of 1 Jamaica document, each read on the issuing authority's own 
 - **Rules read:** 2026-11-04
 - **Official source:** <https://www.pica.gov.jm/passport/photo-requirements>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/jm_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/jm_passport/photo.png>
 
 ---
 

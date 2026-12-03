@@ -9,6 +9,7 @@ The photo rules of 1 Rwanda document, each read on the issuing authority's own p
 - **Rules read:** 2026-12-03
 - **Official source:** <https://support.irembo.gov.rw/en/support/solutions/articles/47001155415-how-to-apply-for-visa>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/rw_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/rw_visa/photo.png>
 
 ---
 

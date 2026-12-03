@@ -11,6 +11,7 @@ The photo rules of 2 Pakistan documents, each read on the issuing authority's ow
 - **Rules read:** 2026-11-05
 - **Official source:** <https://visa.nadra.gov.pk/photograph-guide/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/pk_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/pk_evisa/photo.png>
 
 ## Pakistani passport, online application for Pakistanis abroad (DGI&P e-Services portal, photo upload)
 
@@ -22,6 +23,7 @@ The photo rules of 2 Pakistan documents, each read on the issuing authority's ow
 - **Rules read:** 2026-11-04
 - **Official source:** <https://onlinemrp.dgip.gov.pk/photo-requirements>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/pk_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/pk_passport/photo.png>
 
 ---
 

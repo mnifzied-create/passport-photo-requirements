@@ -8,6 +8,7 @@ The photo rules of 1 Zimbabwe document, each read on the issuing authority's own
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.evisa.gov.zw/app/main.b3ab238bf7af7a11.js>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/zw_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/zw_evisa/photo.png>
 
 ---
 

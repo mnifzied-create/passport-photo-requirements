@@ -10,6 +10,7 @@ The photo rules of 1 Belgium document, each read on the issuing authority's own 
 - **Rules read:** 2026-11-04
 - **Official source:** <https://diplomatie.belgium.be/en/belgians-abroad/belgian-passport/ordinary-passport>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/be_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/be_passport/photo.png>
 
 ---
 

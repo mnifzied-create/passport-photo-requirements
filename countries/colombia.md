@@ -10,6 +10,7 @@ The photo rules of 1 Colombia document, each read on the issuing authority's own
 - **Rules read:** 2026-11-04
 - **Official source:** <https://tramitesmre.cancilleria.gov.co/tramites/enlinea/solicitarVisa.xhtml>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/co_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/co_visa/photo.png>
 
 ---
 

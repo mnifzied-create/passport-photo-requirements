@@ -10,6 +10,7 @@ The photo rules of 1 United Arab Emirates document, each read on the issuing aut
 - **Rules read:** 2026-12-03
 - **Official source:** <https://icp.gov.ae/wp-content/themes/ica_v3/assets/images/servicesGuideEN2024.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ae_emirates_id>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ae_emirates_id/photo.png>
 
 ---
 

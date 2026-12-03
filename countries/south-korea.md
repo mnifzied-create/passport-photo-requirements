@@ -2,6 +2,8 @@
 
 The photo rules of 7 South Korea documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
+[![South Korea passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/south-korea/photo.png)](https://winphoto.io/id/country/south-korea)
+
 ## EPS-TOPIK (Korean Language Test for the Employment Permit System, 고용허가제 한국어능력시험) application photo, printed and attached to the application sheet (HRD Korea)
 
 - **Photo size:** 3.5 cm wide x 4.5 cm high
@@ -9,6 +11,7 @@ The photo rules of 7 South Korea documents, each read on the issuing authority's
 - **Rules read:** 2026-11-19
 - **Official source:** <https://epstopik.hrdkorea.or.kr/epstopik/recp/guide/selectVisitGuideDesc.do?lang=en>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/kr_eps_topik>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/kr_eps_topik/photo.png>
 
 ## South Korea K-ETA (Korea Electronic Travel Authorization) face photo
 
@@ -24,6 +27,7 @@ The photo rules of 7 South Korea documents, each read on the issuing authority's
 - **Rules read:** 2026-11-18
 - **Official source:** <https://www.hikorea.go.kr/info/InfoDatail.pt?CAT_SEQ=182&PARENT_ID=139>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/kr_residence_card>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/kr_residence_card/photo.png>
 
 ## South Korea driver's licence photo (운전면허증 사진), 3.5 x 4.5 cm print or 413 x 531 px JPG online (Korea Road Traffic Authority standard)
 
@@ -33,6 +37,7 @@ The photo rules of 7 South Korea documents, each read on the issuing authority's
 - **Rules read:** 2026-11-18
 - **Official source:** <https://www.safedriving.or.kr/etGuide/selectEtGuide04.do>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/kr_driving_licence>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/kr_driving_licence/photo.png>
 
 ## South Korea visa application photo (visa form and Korea Visa Portal e-Form, 3.5 x 4.5 cm)
 
@@ -41,6 +46,7 @@ The photo rules of 7 South Korea documents, each read on the issuing authority's
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.visa.go.kr/openPage.do?MENU_ID=10204&LANG_TYPE=EN>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/kr_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/kr_visa/photo.png>
 
 ## South Korean passport photo (3.5 x 4.5 cm print, or the online reissue file of about 413 x 531 px)
 
@@ -51,6 +57,7 @@ The photo rules of 7 South Korea documents, each read on the issuing authority's
 - **Rules read:** 2026-11-12
 - **Official source:** <https://www.passport.go.kr/home/kor/contents.do?menuPos=32>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/kr_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/kr_passport/photo.png>
 
 ## TOPIK (Test of Proficiency in Korean, 한국어능력시험) application photo, uploaded at registration on topik.go.kr (NIIED)
 
@@ -61,6 +68,7 @@ The photo rules of 7 South Korea documents, each read on the issuing authority's
 - **Rules read:** 2026-11-18
 - **Official source:** <https://www.topik.go.kr/TWGUID/TWGUID0070.do>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/kr_topik>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/kr_topik/photo.png>
 
 ---
 

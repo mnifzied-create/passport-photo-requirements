@@ -8,6 +8,7 @@ The photo rules of 1 Georgia document, each read on the issuing authority's own 
 - **Rules read:** 2026-11-04
 - **Official source:** <https://www.evisa.gov.ge/GeoVisa/en/Home/FAQ>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ge_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ge_evisa/photo.png>
 
 ---
 

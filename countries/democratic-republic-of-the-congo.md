@@ -10,6 +10,7 @@ The photo rules of 1 Democratic Republic of the Congo document, each read on the
 - **Rules read:** 2026-11-16
 - **Official source:** <https://evisa.gouv.cd/build/assets/appearance-C17ERn_j.js>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/cd_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/cd_evisa/photo.png>
 
 ---
 

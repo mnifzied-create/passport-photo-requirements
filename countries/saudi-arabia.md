@@ -10,6 +10,7 @@ The photo rules of 1 Saudi Arabia document, each read on the issuing authority's
 - **Rules read:** 2026-12-03
 - **Official source:** <https://visa.visitsaudi.com/Home/PhotoSpecifications>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/sa_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/sa_evisa/photo.png>
 
 ---
 

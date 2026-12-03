@@ -10,6 +10,7 @@ The photo rules of 2 Malaysia documents, each read on the issuing authority's ow
 - **Rules read:** 2026-11-15
 - **Official source:** <https://esd.imi.gov.my/portal/photo-requirements/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/my_employment_pass>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/my_employment_pass/photo.png>
 
 ## Malaysia eVISA photo (MyVISA portal; Visa Without Reference rules, Visa With Reference noted)
 
@@ -20,6 +21,7 @@ The photo rules of 2 Malaysia documents, each read on the issuing authority's ow
 - **Rules read:** 2026-12-03
 - **Official source:** <https://malaysiavisa.imi.gov.my/assets/faq/howto-photo-upload.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/my_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/my_evisa/photo.png>
 
 ---
 

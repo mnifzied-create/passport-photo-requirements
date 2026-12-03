@@ -11,6 +11,7 @@ The photo rules of 1 Tanzania document, each read on the issuing authority's own
 - **Rules read:** 2026-11-05
 - **Official source:** <https://visa.immigration.go.tz/guidelines>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/tz_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/tz_evisa/photo.png>
 
 ---
 

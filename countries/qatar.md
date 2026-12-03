@@ -11,6 +11,7 @@ The photo rules of 1 Qatar document, each read on the issuing authority's own pa
 - **Rules read:** 2026-11-04
 - **Official source:** <https://beta-cms.hayya.qa/wp-content/uploads/2025/06/Hayya-Guidelines-EN-2.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/qa_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/qa_visa/photo.png>
 
 ---
 

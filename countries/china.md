@@ -2,6 +2,8 @@
 
 The photo rules of 4 China documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
+[![China passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/china/photo.png)](https://winphoto.io/id/country/china)
+
 ## China residence permit for foreigners (外国人居留许可 / 外国人居留证件) photo: 33x48 mm print and 354-480 x 472-640 px digital
 
 - **Photo size:** 33 mm wide x 48 mm high; 354–480 x 472–640 px
@@ -11,6 +13,7 @@ The photo rules of 4 China documents, each read on the issuing authority's own p
 - **Rules read:** 2026-11-19
 - **Official source:** <https://www.nia.gov.cn/n741445/n763221/index.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/cn_residence_permit>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/cn_residence_permit/photo.png>
 
 ## Chinese passport and travel document (旅行证) photo for citizens abroad (China Consular app upload; 33x48 mm prints)
 
@@ -21,6 +24,7 @@ The photo rules of 4 China documents, each read on the issuing authority's own p
 - **Rules read:** 2026-11-04
 - **Official source:** <https://cs.mfa.gov.cn/zggmcgx/hzlxz_149470/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/cn_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/cn_passport/photo.png>
 
 ## Chinese visa application photo (paper 33x48 mm and online-form digital photo)
 
@@ -31,6 +35,7 @@ The photo rules of 4 China documents, each read on the issuing authority's own p
 - **Rules read:** 2026-12-03
 - **Official source:** <https://cr.china-embassy.gov.cn/esp/lsyw/aviso/202312/t20231220_11207351.htm>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/cn_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/cn_visa/photo.png>
 
 ## Mainland Travel Permit for Hong Kong and Macao Residents (港澳居民來往內地通行證, Home Return Permit / 回鄉證) photo, applications in Hong Kong at China Travel Service: 33x48 mm print and 354x472 px digital
 
@@ -41,6 +46,7 @@ The photo rules of 4 China documents, each read on the issuing authority's own p
 - **Rules read:** 2026-11-19
 - **Official source:** <https://www.ctshk.com/mep/wp-content/uploads/2025/01/photoStandard.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/cn_mainland_travel_permit>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/cn_mainland_travel_permit/photo.png>
 
 ---
 

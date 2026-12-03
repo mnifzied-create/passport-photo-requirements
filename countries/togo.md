@@ -9,6 +9,7 @@ The photo rules of 1 Togo document, each read on the issuing authority's own pag
 - **Rules read:** 2026-11-16
 - **Official source:** <https://voyage.gouv.tg/faq>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/tg_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/tg_evisa/photo.png>
 
 ---
 

@@ -13,6 +13,12 @@ Maintained by [WinPhoto ID](https://winphoto.io/id), a free passport and visa ph
 
 The live table is at <https://winphoto.io/id/photo-sizes> (also as [CSV](https://winphoto.io/id/photo-sizes.csv) and [JSON](https://winphoto.io/id/photo-sizes.json)). This repository is a copy; the live table is updated first.
 
+## Size charts
+
+Each document with a checker also has its photo size, head size and background on one chart, at `https://winphoto.io/id/<id>/photo.png` (the `id` column), and each country with several documents has one at its page's address followed by `/photo.png`. The charts are free to use on any site with a link to the page they come from; each country page here lists its documents' charts.
+
+[![U.S. passport (book or card) photo size chart](https://winphoto.io/id/us_passport/photo.png)](https://winphoto.io/id/us_passport)
+
 ## What the table shows
 
 - 215 passport, visa and ID documents from 71 countries are in the table, each read on the issuing authority's own page.

@@ -2,6 +2,8 @@
 
 The photo rules of 10 United Kingdom documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
+[![United Kingdom passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/united-kingdom/photo.png)](https://winphoto.io/id/country/united-kingdom)
+
 ## Blue Badge (disabled person's parking badge), England: badge holder's photo for the GOV.UK online application or a council paper form
 
 - **Photo size:** 35 mm wide x 45 mm high (passport size)
@@ -12,6 +14,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **Rules read:** 2026-11-18
 - **Official source:** <https://www.gov.uk/apply-blue-badge>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_blue_badge>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/uk_blue_badge/photo.png>
 
 ## Great Britain photocard driving licence (DVLA), printed passport type photo for D1 postal applications
 
@@ -21,6 +24,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **Rules read:** 2026-11-18
 - **Official source:** <https://www.gov.uk/renew-driving-licence>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_driving_licence>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/uk_driving_licence/photo.png>
 
 ## London Freedom Pass (London Councils): Older Person's and Disabled Person's Freedom Pass photo
 
@@ -29,6 +33,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **Rules read:** 2026-11-18
 - **Official source:** <https://www.freedompass.org/apply-pass/older-persons-freedom-pass/what-i-need-apply>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_freedom_pass>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/uk_freedom_pass/photo.png>
 
 ## Northern Ireland photocard driving licence (DVA), printed photo for postal applications
 
@@ -38,6 +43,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.nidirect.gov.uk/articles/photo-your-driving-licence>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_ni_driving_licence>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/uk_ni_driving_licence/photo.png>
 
 ## UK Electronic Travel Authorisation (ETA), face photo
 
@@ -48,6 +54,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **Rules read:** 2026-12-02
 - **Official source:** <https://www.gov.uk/eta/apply>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_eta>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/uk_eta/photo.png>
 
 ## UK passport for a baby or child, paper application (printed photos)
 
@@ -56,6 +63,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.gov.uk/photos-for-passports/photo-requirements>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_passport_baby>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/uk_passport_baby/photo.png>
 
 ## UK passport, online application (digital photo)
 
@@ -67,6 +75,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.gov.uk/photos-for-passports>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_passport_online>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/uk_passport_online/photo.png>
 
 ## UK passport, paper application (printed photos)
 
@@ -76,6 +85,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.gov.uk/photos-for-passports/photo-requirements>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_passport_print>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/uk_passport_print/photo.png>
 
 ## UK visa application from outside the UK (entry clearance), facial photo
 
@@ -92,6 +102,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_visa_digital_photo>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/uk_visa_digital_photo/photo.png>
 
 ---
 

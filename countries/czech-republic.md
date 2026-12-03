@@ -10,6 +10,7 @@ The photo rules of 2 Czech Republic documents, each read on the issuing authorit
 - **Rules read:** 2026-11-15
 - **Official source:** <https://ipc.gov.cz/en/forms-and-documents/documents/photograph/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/cz_residence_permit>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/cz_residence_permit/photo.png>
 
 ## Czech visa application photo (Schengen and long-term visa), printed 35 x 45 mm
 
@@ -19,6 +20,7 @@ The photo rules of 2 Czech Republic documents, each read on the issuing authorit
 - **Rules read:** 2026-11-15
 - **Official source:** <https://mzv.gov.cz/jnp/en/information_for_aliens/supporting_documents_overview/photo.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/cz_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/cz_visa/photo.png>
 
 ---
 

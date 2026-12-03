@@ -11,6 +11,7 @@ The photo rules of 1 Laos document, each read on the issuing authority's own pag
 - **Rules read:** 2026-11-05
 - **Official source:** <https://laoevisa.gov.la/info>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/la_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/la_evisa/photo.png>
 
 ---
 

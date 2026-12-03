@@ -2,6 +2,8 @@
 
 The photo rules of 7 Japan documents, each read on the issuing authority's own page. Last read 2026-11-19. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
+[![Japan passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/japan/photo.png)](https://winphoto.io/id/country/japan)
+
 ## JAPAN eVISA (evisa.mofa.go.jp) facial photo upload
 
 - **File:** JPEG, PNG, GIF, HEIC; up to 2000 KB
@@ -9,6 +11,7 @@ The photo rules of 7 Japan documents, each read on the issuing authority's own p
 - **Rules read:** 2026-11-16
 - **Official source:** <https://www.evisa.mofa.go.jp/index>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/jp_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/jp_evisa/photo.png>
 
 ## JLPT (Japanese-Language Proficiency Test, 日本語能力試験) application face photo, uploaded on MyJLPT when applying to sit the test in Japan (JEES)
 
@@ -18,6 +21,7 @@ The photo rules of 7 Japan documents, each read on the issuing authority's own p
 - **Rules read:** 2026-11-19
 - **Official source:** <https://info.jees-jlpt.jp/myjlpt/application.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/jp_jlpt>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/jp_jlpt/photo.png>
 
 ## Japan My Number Card (マイナンバーカード) application photo (J-LIS: 4.5 x 3.5 cm print by post, or a JPEG file online)
 
@@ -28,6 +32,7 @@ The photo rules of 7 Japan documents, each read on the issuing authority's own p
 - **Rules read:** 2026-11-18
 - **Official source:** <https://www.kojinbango-card.go.jp/apprec/apply/facephoto/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/jp_my_number_card>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/jp_my_number_card/photo.png>
 
 ## Japan driver's licence application photo (運転免許 申請用写真 / 持参写真), 3.0 cm high x 2.4 cm wide (Tokyo Metropolitan Police Department standard)
 
@@ -37,6 +42,7 @@ The photo rules of 7 Japan documents, each read on the issuing authority's own p
 - **Rules read:** 2026-11-18
 - **Official source:** <https://www.keishicho.metro.tokyo.lg.jp/menkyo/koshin/koshin/koshin02_2.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/jp_driving_licence>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/jp_driving_licence/photo.png>
 
 ## Japan residence card and Certificate of Eligibility application photo (Immigration Services Agency, 4 cm x 3 cm)
 
@@ -47,6 +53,7 @@ The photo rules of 7 Japan documents, each read on the issuing authority's own p
 - **Rules read:** 2026-11-15
 - **Official source:** <https://www.moj.go.jp/isa/applications/status/photo_info_00002.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/jp_residence_card>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/jp_residence_card/photo.png>
 
 ## Japan visa application photo (paper form at an embassy, consulate or accredited agency)
 
@@ -56,6 +63,7 @@ The photo rules of 7 Japan documents, each read on the issuing authority's own p
 - **Rules read:** 2026-11-04
 - **Official source:** <https://www.mofa.go.jp/files/000124525.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/jp_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/jp_visa/photo.png>
 
 ## Japanese passport (旅券) application photo, printed 35 x 45 mm or uploaded in the online application (Mynaportal / ORRnet)
 
@@ -66,6 +74,7 @@ The photo rules of 7 Japan documents, each read on the issuing authority's own p
 - **Rules read:** 2026-11-05
 - **Official source:** <https://www.mofa.go.jp/mofaj/toko/passport/ic_photo.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/jp_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/jp_passport/photo.png>
 
 ---
 

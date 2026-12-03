@@ -10,6 +10,7 @@ The photo rules of 1 Morocco document, each read on the issuing authority's own 
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20Fr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ma_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ma_evisa/photo.png>
 
 ---
 

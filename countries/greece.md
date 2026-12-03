@@ -11,6 +11,7 @@ The photo rules of 1 Greece document, each read on the issuing authority's own p
 - **Rules read:** 2026-11-04
 - **Official source:** <https://passport.gov.gr/inner.php/diadikasia-ekdosis/documents/downloads/texnikes-prodiagrafes-photo/specificationphoto.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/gr_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/gr_passport/photo.png>
 
 ---
 

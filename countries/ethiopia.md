@@ -11,6 +11,7 @@ The photo rules of 1 Ethiopia document, each read on the issuing authority's own
 - **Rules read:** 2026-11-05
 - **Official source:** <https://www.evisa.gov.et/static/js/main.ccc32951.js>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/et_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/et_evisa/photo.png>
 
 ---
 

@@ -11,6 +11,7 @@ The photo rules of 1 Thailand document, each read on the issuing authority's own
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.thaievisa.go.th/visa/tourist-visa>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/th_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/th_evisa/photo.png>
 
 ---
 

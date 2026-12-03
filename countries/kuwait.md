@@ -10,6 +10,7 @@ The photo rules of 1 Kuwait document, each read on the issuing authority's own p
 - **Rules read:** 2026-12-03
 - **Official source:** <https://kuwaitvisa.moi.gov.kw/assets/i18n/en.json>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/kw_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/kw_evisa/photo.png>
 
 ---
 

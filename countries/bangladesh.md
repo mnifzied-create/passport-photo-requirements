@@ -17,6 +17,7 @@ The photo rules of 2 Bangladesh documents, each read on the issuing authority's 
 - **Rules read:** 2026-11-16
 - **Official source:** <https://visa.gov.bd/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/bd_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/bd_visa/photo.png>
 
 ---
 

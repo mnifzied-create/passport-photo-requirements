@@ -10,6 +10,7 @@ The photo rules of 2 Denmark documents, each read on the issuing authority's own
 - **Rules read:** 2026-11-19
 - **Official source:** <https://www.borger.dk/transport-trafik-rejser/Biler-og-koerekort/koerekort/forny-dit-koerekort>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/dk_driving_licence>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/dk_driving_licence/photo.png>
 
 ## Danish residence permit and residence card: facial image recorded with your fingerprints (biometric features)
 

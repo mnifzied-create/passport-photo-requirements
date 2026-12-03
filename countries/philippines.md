@@ -2,6 +2,8 @@
 
 The photo rules of 4 Philippines documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
+[![Philippines passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/philippines/photo.png)](https://winphoto.io/id/country/philippines)
+
 ## Philippine dual citizenship petition under RA 9225 (retention or re-acquisition of Philippine citizenship), printed photos, Philippine Consulate General in New York
 
 - **Photo size:** 2 x 2 inches
@@ -10,6 +12,7 @@ The photo rules of 4 Philippines documents, each read on the issuing authority's
 - **Rules read:** 2026-11-18
 - **Official source:** <https://newyorkpcg.org/pcgny/consular-services/dual-citizenship/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ph_dual_citizenship>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ph_dual_citizenship/photo.png>
 
 ## Philippine passport (photo captured live by DFA)
 
@@ -25,6 +28,7 @@ The photo rules of 4 Philippines documents, each read on the issuing authority's
 - **Rules read:** 2026-11-04
 - **Official source:** <https://newyorkpcg.org/pcgny/consular-services/visa/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ph_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ph_visa/photo.png>
 
 ## Philippines e-Visa (evisa.gov.ph) ICAO photo upload
 
@@ -35,6 +39,7 @@ The photo rules of 4 Philippines documents, each read on the issuing authority's
 - **Rules read:** 2026-12-03
 - **Official source:** <https://evisa.gov.ph/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ph_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ph_evisa/photo.png>
 
 ---
 

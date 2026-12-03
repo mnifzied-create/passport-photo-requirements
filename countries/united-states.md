@@ -2,6 +2,8 @@
 
 The photo rules of 22 United States documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
+[![United States passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/united-states/photo.png)](https://winphoto.io/id/country/united-states)
+
 ## ACT test registration photo (ACT Education Corp., uploaded in MyACT; prints on the admission ticket)
 
 - **Photo size:** 480 x 640 px
@@ -10,6 +12,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-11-18
 - **Official source:** <https://www.act.org/content/act/en/products-and-services/the-act/registration/photo-submission-requirements.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_act>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_act/photo.png>
 
 ## Application for Carrier Documentation, Form I-131A (green card holders and travel-document holders abroad whose card or document was lost, stolen or destroyed) photos
 
@@ -18,6 +21,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-131ainstr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_i131a>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_i131a/photo.png>
 
 ## Asylum application photos, Form I-589 (Application for Asylum and for Withholding of Removal)
 
@@ -32,6 +36,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-765instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_daca>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_daca/photo.png>
 
 ## Diversity Visa (DV, green card lottery) entry digital photo
 
@@ -42,6 +47,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-11-04
 - **Official source:** <https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_dv_lottery>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_dv_lottery/photo.png>
 
 ## Diversity Visa (DV, green card lottery) entry digital photo for a child or baby listed on the entry
 
@@ -52,6 +58,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-11-04
 - **Official source:** <https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_dv_lottery_child>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_dv_lottery_child/photo.png>
 
 ## ESTA (Visa Waiver Program travel authorization), selfie
 
@@ -72,6 +79,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_i485>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_i485/photo.png>
 
 ## Petition for Alien Fiancé(e), Form I-129F (K-1 fiancé(e) or K-3 spouse) photos of the petitioner and the beneficiary
 
@@ -80,6 +88,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-129finstr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_i129f>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_i129f/photo.png>
 
 ## Petition for Alien Relative, Form I-130 / I-130A, spouse petition photos (petitioner and spouse)
 
@@ -88,6 +97,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-130instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_i130>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_i130/photo.png>
 
 ## Petition to Remove Conditions on Residence, Form I-751 (10-year Green Card)
 
@@ -102,6 +112,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/n-600>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_n600>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_n600/photo.png>
 
 ## U.S. naturalization photos, Form N-400 (Application for Naturalization), applicants residing outside the U.S.
 
@@ -110,6 +121,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/n-400instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_n400>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_n400/photo.png>
 
 ## U.S. passport (book or card)
 
@@ -120,6 +132,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-11-04
 - **Official source:** <https://travel.state.gov/en/passports/apply/help/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_passport>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_passport/photo.png>
 
 ## U.S. passport for a baby or young child (printed photo with Form DS-11)
 
@@ -128,6 +141,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-11-04
 - **Official source:** <https://travel.state.gov/en/passports/apply/help/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_passport_baby>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_passport_baby/photo.png>
 
 ## U.S. passport online renewal (digital photo upload)
 
@@ -137,6 +151,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-11-04
 - **Official source:** <https://travel.state.gov/en/passports/renew-replace/online/upload-digital-photo.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_passport_online>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_passport_online/photo.png>
 
 ## U.S. travel document photos, Form I-131 (advance parole, TPS travel authorization, refugee travel document from abroad)
 
@@ -145,6 +160,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-131instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_travel_document>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_travel_document/photo.png>
 
 ## U.S. visa photo (DS-160 / DS-1648 nonimmigrant digital image; DS-260 immigrant visa prints)
 
@@ -155,6 +171,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-11-04
 - **Official source:** <https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_visa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_visa/photo.png>
 
 ## U.S. visa photo for a baby or child (DS-160 / DS-1648 digital image; DS-260 prints)
 
@@ -165,6 +182,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-11-11
 - **Official source:** <https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_visa_child>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_visa_child/photo.png>
 
 ## U.S. work permit (Employment Authorization Document, EAD), Form I-765 photos
 
@@ -173,6 +191,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-765instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_work_permit>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_work_permit/photo.png>
 
 ## Veteran ID Card (VIC), US Department of Veterans Affairs: digital color photo uploaded with the online application
 
@@ -181,6 +200,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-11-18
 - **Official source:** <https://www.va.gov/records/get-veteran-id-cards/vic/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_veteran_id_card>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_veteran_id_card/photo.png>
 
 ---
 

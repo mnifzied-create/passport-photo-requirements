@@ -9,6 +9,7 @@ The photo rules of 1 Libya document, each read on the issuing authority's own pa
 - **Rules read:** 2026-11-16
 - **Official source:** <https://evisa.gov.ly/assets/index-CB7I7P0k.js>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ly_evisa>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ly_evisa/photo.png>
 
 ---
 
