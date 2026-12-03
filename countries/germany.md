@@ -1,6 +1,6 @@
 # Germany: passport, visa and ID photo requirements
 
-The photo rules of 5 Germany documents, each read on the issuing authority's own page. Last read 2026-11-18. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 5 Germany documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## German driving licence (Führerschein) photo: printed biometric photo for a Fahrerlaubnis application (Berlin LABO)
 
@@ -22,7 +22,7 @@ The photo rules of 5 Germany documents, each read on the issuing authority's own
 
 ## German passport (Reisepass) and identity card (Personalausweis) photo, applied for in Germany
 
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.gesetze-im-internet.de/pa_g_1986/__6.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/de_passport>
 

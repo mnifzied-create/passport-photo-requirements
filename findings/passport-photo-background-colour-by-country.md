@@ -1,10 +1,10 @@
 # Passport photo background colour by country
 
-Of 184 passport, visa and ID photo rules, 87 ask for white alone and 7 say the background must not be white. Every document's background rule, by country, from the official page.
+Of 185 passport, visa and ID photo rules, 88 ask for white alone and 7 say the background must not be white. Every document's background rule, by country, from the official page.
 
 Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id). Data: [CC BY 4.0](../LICENSE).
 
-White is the most common background for an official photo, but not the only one. Of the 212 documents in WinPhoto ID's table, 184 have a background rule on record: 87 ask for white alone, 97 accept or ask for another light colour, and 7 say the background must not be white. The rules were read between 4 November 2026 and 3 December 2026. Only the issuing authority decides whether a photo is accepted.
+White is the most common background for an official photo, but not the only one. Of the 215 documents in WinPhoto ID's table, 185 have a background rule on record: 88 ask for white alone, 97 accept or ask for another light colour, and 7 say the background must not be white. The rules were read between 4 November 2026 and 3 December 2026. Only the issuing authority decides whether a photo is accepted.
 
 The background column gives the rule in the official page's terms, shortened; each document's page quotes it in full. A photo with the wrong background: [what to do](https://winphoto.io/id/fix/background-not-white).
 
@@ -61,13 +61,13 @@ The background column gives the rule in the official page's terms, shortened; ea
 | Country | Document | Background | Rules read |
 |---|---|---|---|
 | Myanmar | [Myanmar e-visa photo](https://winphoto.io/id/mm_evisa) | plain white or off-white | 5 Nov 2026 |
-| United States | [DACA photo](https://winphoto.io/id/us_daca) | white to off-white | 16 Nov 2026 |
+| United States | [DACA photo](https://winphoto.io/id/us_daca) | white to off-white | 3 Dec 2026 |
 | United States | [DV lottery photo](https://winphoto.io/id/us_dv_lottery) | plain white or off-white | 4 Nov 2026 |
 | United States | [DV lottery photo for a child](https://winphoto.io/id/us_dv_lottery_child) | plain white or off-white; for a baby, a plain white or off-white sheet, or a car seat covered with one | 4 Nov 2026 |
-| United States | [I-129F photo](https://winphoto.io/id/us_i129f) | white to off-white | 16 Nov 2026 |
-| United States | [I-130 photo](https://winphoto.io/id/us_i130) | white to off-white | 16 Nov 2026 |
-| United States | [I-131 photo](https://winphoto.io/id/us_travel_document) | white to off-white | 16 Nov 2026 |
-| United States | [I-131A photo](https://winphoto.io/id/us_i131a) | white to off-white | 18 Nov 2026 |
+| United States | [I-129F photo](https://winphoto.io/id/us_i129f) | white to off-white | 3 Dec 2026 |
+| United States | [I-130 photo](https://winphoto.io/id/us_i130) | white to off-white | 3 Dec 2026 |
+| United States | [I-131 photo](https://winphoto.io/id/us_travel_document) | white to off-white | 3 Dec 2026 |
+| United States | [I-131A photo](https://winphoto.io/id/us_i131a) | white to off-white | 3 Dec 2026 |
 | United States | [I-485 green card photo](https://winphoto.io/id/us_i485) | white to off-white | 3 Dec 2026 |
 | United States | [N-400 photo](https://winphoto.io/id/us_n400) | white to off-white | 3 Dec 2026 |
 | United States | [N-600 photo](https://winphoto.io/id/us_n600) | white to off-white | 3 Dec 2026 |
@@ -140,7 +140,7 @@ The background column gives the rule in the official page's terms, shortened; ea
 | United Kingdom | [UK visa digital photo](https://winphoto.io/id/uk_visa_digital_photo) | plain light-coloured, in clear contrast to you | 3 Dec 2026 |
 | United States | [ACT photo requirements](https://winphoto.io/id/us_act) | plain background (busy backgrounds might make the photo unacceptable) | 18 Nov 2026 |
 
-## White (87)
+## White (88)
 
 | Country | Document | Background | Rules read |
 |---|---|---|---|
@@ -202,6 +202,7 @@ The background column gives the rule in the official page's terms, shortened; ea
 | Poland | [Polish passport photo](https://winphoto.io/id/pl_passport) | white, evenly lit, no shadows or decorative elements (the passport act says a uniform light background) | 4 Nov 2026 |
 | Russia | [Russian internal passport photo](https://winphoto.io/id/ru_internal_passport) | white, even, with no stripes, spots, other objects or shadows | 19 Nov 2026 |
 | Russia | [Russian passport photo](https://winphoto.io/id/ru_passport) | white, even, with no stripes, spots, other objects or shadows | 19 Nov 2026 |
+| Rwanda | [Rwanda visa photo](https://winphoto.io/id/rw_visa) | white | 3 Dec 2026 |
 | Saudi Arabia | [Saudi visa photo](https://winphoto.io/id/sa_evisa) | white, no pattern, no shadows (visa.visitsaudi.com); plain (ksavisa.sa) | 3 Dec 2026 |
 | Schengen Area (France-Visas and German missions quoted) | [Schengen visa photo](https://winphoto.io/id/schengen_visa) | plain light-coloured (France-Visas); white (German mission in Dhaka) | 4 Nov 2026 |
 | Singapore | [Singapore citizenship photo](https://winphoto.io/id/sg_citizenship) | white | 15 Nov 2026 |
@@ -234,13 +235,13 @@ The background column gives the rule in the official page's terms, shortened; ea
 
 ## Where the figures come from
 
-Each row is one document in WinPhoto ID's table of 212 passport, visa and ID photo rules, read on the issuing authority's own page; the date in each row is the day that page was read. The whole table is [on one page](https://winphoto.io/id/photo-sizes), and the same data is open on GitHub under CC BY 4.0: [passport-photo-requirements](https://github.com/mnifzied-create/passport-photo-requirements). Only the issuing authority decides whether a photo is accepted. Each document's page links its official source, and most have a [free photo checker](https://winphoto.io/id) that measures your photo against those rules, in your browser.
+Each row is one document in WinPhoto ID's table of 215 passport, visa and ID photo rules, read on the issuing authority's own page; the date in each row is the day that page was read. The whole table is [on one page](https://winphoto.io/id/photo-sizes), and the same data is open on GitHub under CC BY 4.0: [passport-photo-requirements](https://github.com/mnifzied-create/passport-photo-requirements). Only the issuing authority decides whether a photo is accepted. Each document's page links its official source, and most have a [free photo checker](https://winphoto.io/id) that measures your photo against those rules, in your browser.
 
 ## Questions
 
 ### What colour background does a passport photo need?
 
-Of the 184 documents with a background rule in the table, 87 ask for white alone; the others accept or ask for off-white, light grey, cream or another plain light colour, and 7 say the background must not be white. The tables above give each document's rule.
+Of the 185 documents with a background rule in the table, 88 ask for white alone; the others accept or ask for off-white, light grey, cream or another plain light colour, and 7 say the background must not be white. The tables above give each document's rule.
 
 ### Which passport photos must not have a white background?
 

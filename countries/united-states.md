@@ -15,7 +15,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 
 - **Photo size:** 2 x 2 inches
 - **Background:** white to off-white
-- **Rules read:** 2026-11-18
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-131ainstr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_i131a>
 
@@ -29,7 +29,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 
 - **Photo size:** 2 x 2 inches
 - **Background:** white to off-white
-- **Rules read:** 2026-11-16
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-765instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_daca>
 
@@ -77,7 +77,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 
 - **Photo size:** 2 x 2 inches
 - **Background:** white to off-white
-- **Rules read:** 2026-11-16
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-129finstr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_i129f>
 
@@ -85,7 +85,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 
 - **Photo size:** 2 x 2 inches
 - **Background:** white to off-white
-- **Rules read:** 2026-11-16
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-130instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_i130>
 
@@ -142,7 +142,7 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 
 - **Photo size:** 2 x 2 inches
 - **Background:** white to off-white
-- **Rules read:** 2026-11-16
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-131instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_travel_document>
 

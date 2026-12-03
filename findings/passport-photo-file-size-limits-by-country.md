@@ -1,10 +1,10 @@
 # Passport photo file size limits by country, in KB
 
-99 passport, visa and ID documents publish a maximum file size for the digital photo, from 20 KB to 20,000 KB. Each limit by country, in KB, from the official rules.
+102 passport, visa and ID documents publish a maximum file size for the digital photo, from 20 KB to 20,000 KB. Each limit by country, in KB, from the official rules.
 
 Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id). Data: [CC BY 4.0](../LICENSE).
 
-An online application can set how large the photo file may be, and sometimes how small. Of the 212 documents in WinPhoto ID's table, 99 publish a maximum file size: the smallest is 20 KB (Pakistani passport photo online), the largest 20,000 KB, and 7 are under 100 KB. 39 also set a minimum. The rules were read between 4 November 2026 and 3 December 2026. Only the issuing authority decides whether a photo is accepted.
+An online application can set how large the photo file may be, and sometimes how small. Of the 215 documents in WinPhoto ID's table, 102 publish a maximum file size: the smallest is 20 KB (Pakistani passport photo online), the largest 20,000 KB, and 7 are under 100 KB. 40 also set a minimum. The rules were read between 4 November 2026 and 3 December 2026. Only the issuing authority decides whether a photo is accepted.
 
 The table runs from the smallest limit to the largest. 1,000 KB is 1 MB; a limit the rules give in MB is shown here in KB.
 
@@ -44,11 +44,13 @@ The table runs from the smallest limit to the largest. 1,000 KB is 1 MB; a limit
 | Ghana | [Ghana passport photo](https://winphoto.io/id/gh_passport) |  | 250 KB | JPEG | 4 Nov 2026 |
 | India | [Indian baby passport photo](https://winphoto.io/id/in_passport_baby) |  | 250 KB |  | 4 Nov 2026 |
 | India | [Indian passport photo](https://winphoto.io/id/in_passport) |  | 250 KB |  | 3 Dec 2026 |
+| Uganda | [Uganda e-visa photo](https://winphoto.io/id/ug_evisa) | 5 KB | 250 KB | JPEG, PNG | 3 Dec 2026 |
 | Bangladesh | [Bangladesh visa photo](https://winphoto.io/id/bd_visa) |  | 300 KB | JPEG | 16 Nov 2026 |
 | Colombia | [Colombia visa photo](https://winphoto.io/id/co_visa) |  | 300 KB | JPEG | 4 Nov 2026 |
 | India | [India regular visa photo](https://winphoto.io/id/in_visa_regular) | 10 KB | 300 KB | JPEG | 3 Dec 2026 |
 | Pakistan | [Pakistan e-visa photo](https://winphoto.io/id/pk_evisa) |  | 350 KB | JPEG, PNG | 5 Nov 2026 |
 | India | [TG TET photo and signature size](https://winphoto.io/id/in_tg_tet) |  | 500 KB | JPEG | 3 Dec 2026 |
+| Rwanda | [Rwanda visa photo](https://winphoto.io/id/rw_visa) |  | 500 KB | JPEG | 3 Dec 2026 |
 | South Korea | [Korea driving licence photo](https://winphoto.io/id/kr_driving_licence) |  | 500 KB | JPEG | 18 Nov 2026 |
 | South Korea | [Korean passport photo](https://winphoto.io/id/kr_passport) |  | 500 KB | JPEG | 12 Nov 2026 |
 | Tanzania | [Tanzania e-visa photo](https://winphoto.io/id/tz_evisa) |  | 500 KB | JPEG | 5 Nov 2026 |
@@ -61,6 +63,7 @@ The table runs from the smallest limit to the largest. 1,000 KB is 1 MB; a limit
 | Libya | [Libya e-visa photo](https://winphoto.io/id/ly_evisa) |  | 1,000 KB | JPEG | 16 Nov 2026 |
 | Morocco | [Morocco e-visa photo](https://winphoto.io/id/ma_evisa) |  | 1,000 KB | JPEG | 3 Dec 2026 |
 | Uzbekistan | [Uzbekistan e-visa photo](https://winphoto.io/id/uz_evisa) |  | 1,000 KB | JPEG | 4 Nov 2026 |
+| Zimbabwe | [Zimbabwe e-visa photo](https://winphoto.io/id/zw_evisa) |  | 1,000 KB | JPEG, PNG | 3 Dec 2026 |
 | Nigeria | [Nigerian passport photo](https://winphoto.io/id/ng_passport) |  | 1,999 KB |  | 4 Nov 2026 |
 | Ethiopia | [Ethiopia e-visa photo](https://winphoto.io/id/et_evisa) |  | 2,000 KB | JPEG, PNG | 5 Nov 2026 |
 | Indonesia | [Indonesia e-Visa photo](https://winphoto.io/id/id_evisa) |  | 2,000 KB | JPEG, PNG | 3 Dec 2026 |
@@ -118,13 +121,13 @@ Lowering the JPEG quality a little takes a file under its limit with no change t
 
 ## Where the figures come from
 
-Each row is one document in WinPhoto ID's table of 212 passport, visa and ID photo rules, read on the issuing authority's own page; the date in each row is the day that page was read. The whole table is [on one page](https://winphoto.io/id/photo-sizes), and the same data is open on GitHub under CC BY 4.0: [passport-photo-requirements](https://github.com/mnifzied-create/passport-photo-requirements). Only the issuing authority decides whether a photo is accepted. Each document's page links its official source, and most have a [free photo checker](https://winphoto.io/id) that measures your photo against those rules, in your browser.
+Each row is one document in WinPhoto ID's table of 215 passport, visa and ID photo rules, read on the issuing authority's own page; the date in each row is the day that page was read. The whole table is [on one page](https://winphoto.io/id/photo-sizes), and the same data is open on GitHub under CC BY 4.0: [passport-photo-requirements](https://github.com/mnifzied-create/passport-photo-requirements). Only the issuing authority decides whether a photo is accepted. Each document's page links its official source, and most have a [free photo checker](https://winphoto.io/id) that measures your photo against those rules, in your browser.
 
 ## Questions
 
 ### What file size should a passport photo be?
 
-It depends on the document. 99 documents in the table publish a maximum, from 20 KB to 20,000 KB, and 39 of them also a minimum; the table above gives each one.
+It depends on the document. 102 documents in the table publish a maximum, from 20 KB to 20,000 KB, and 40 of them also a minimum; the table above gives each one.
 
 ### Which passport photo has the smallest file size limit?
 

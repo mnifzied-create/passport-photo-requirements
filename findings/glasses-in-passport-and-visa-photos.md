@@ -4,7 +4,7 @@
 
 Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id). Data: [CC BY 4.0](../LICENSE).
 
-Of the 212 passport, visa and ID documents in WinPhoto ID's table, the official rules of 114 say something about glasses. For 24 of them glasses are not allowed at all; for 8 they are allowed only if you have to wear them; for 73 they are allowed with no tint and no glare; and 9 allow them with the eyes clearly visible. The rules were read between 4 November 2026 and 3 December 2026. Only the issuing authority decides whether a photo is accepted.
+Of the 215 passport, visa and ID documents in WinPhoto ID's table, the official rules of 114 say something about glasses. For 24 of them glasses are not allowed at all; for 8 they are allowed only if you have to wear them; for 73 they are allowed with no tint and no glare; and 9 allow them with the eyes clearly visible. The rules were read between 4 November 2026 and 3 December 2026. Only the issuing authority decides whether a photo is accepted.
 
 ## Where glasses are not allowed
 
@@ -56,7 +56,7 @@ The other 82 documents allow glasses: 73 only with clear lenses and no glare on 
 
 ## Where the figures come from
 
-Each row is one document in WinPhoto ID's table of 212 passport, visa and ID photo rules, read on the issuing authority's own page; the date in each row is the day that page was read. The whole table is [on one page](https://winphoto.io/id/photo-sizes), and the same data is open on GitHub under CC BY 4.0: [passport-photo-requirements](https://github.com/mnifzied-create/passport-photo-requirements). Only the issuing authority decides whether a photo is accepted. Each document's page links its official source, and most have a [free photo checker](https://winphoto.io/id) that measures your photo against those rules, in your browser.
+Each row is one document in WinPhoto ID's table of 215 passport, visa and ID photo rules, read on the issuing authority's own page; the date in each row is the day that page was read. The whole table is [on one page](https://winphoto.io/id/photo-sizes), and the same data is open on GitHub under CC BY 4.0: [passport-photo-requirements](https://github.com/mnifzied-create/passport-photo-requirements). Only the issuing authority decides whether a photo is accepted. Each document's page links its official source, and most have a [free photo checker](https://winphoto.io/id) that measures your photo against those rules, in your browser.
 
 ## Questions
 
