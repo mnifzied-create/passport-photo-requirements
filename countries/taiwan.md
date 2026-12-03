@@ -1,6 +1,6 @@
 # Taiwan: passport, visa and ID photo requirements
 
-The photo rules of 3 Taiwan documents, each read on the issuing authority's own page. Last read 2026-11-16. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 3 Taiwan documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## Taiwan (Republic of China) passport photo (35 x 45 mm print, and a JPG of at least 413 x 531 px for the online system)
 
@@ -17,7 +17,7 @@ The photo rules of 3 Taiwan documents, each read on the issuing authority's own 
 - **Photo size:** 35 mm wide x 45 mm high
 - **Background:** plain white, uniform lighting, no shadows or reflections
 - **Glasses:** allowed with no tint and no glare
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.boca.gov.tw/cp-158-250-a5a40-2.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/tw_visa>
 

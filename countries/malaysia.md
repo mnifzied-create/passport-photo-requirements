@@ -1,6 +1,6 @@
 # Malaysia: passport, visa and ID photo requirements
 
-The photo rules of 2 Malaysia documents, each read on the issuing authority's own page. Last read 2026-11-15. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 2 Malaysia documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## Malaysia Employment Pass and expatriate pass photo (ESD Online, 35 x 50 mm, at most 25 KB)
 
@@ -17,7 +17,7 @@ The photo rules of 2 Malaysia documents, each read on the issuing authority's ow
 - **File:** up to 2000 KB
 - **Background:** plain white, no border or frame (VTR); plain white or plain blue (VDR)
 - **Taken by:** a commercial photographer or studio
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://malaysiavisa.imi.gov.my/assets/faq/howto-photo-upload.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/my_evisa>
 

@@ -1,8 +1,8 @@
 {
- "title": "Passport and visa photo sizes of the world: 207 documents, each from the official rule",
+ "title": "Passport and visa photo sizes of the world: 212 documents, each from the official rule",
  "url": "https://winphoto.io/id/photo-sizes",
- "data_as_of": "2026-11-20",
- "documents": 207,
+ "data_as_of": "2026-12-03",
+ "documents": 212,
  "method": "Every row is read from the issuing authority's own page, linked in source_url, on the date in rules_read. A null is a rule the official page does not state. Only the issuing authority decides whether a photo is accepted.",
  "reuse": "You may quote or reuse this table with a link to this page.",
  "columns": [
@@ -29,28 +29,28 @@
   "source_url"
  ],
  "findings": [
-  "207 passport, visa and ID documents from 67 countries are in the table, each read on the issuing authority's own page.",
-  "Of the 127 documents with a printed photo size on record, 74 are 35 x 45 mm, 20 are 51 x 51 mm (2 x 2 inches) and 33 are another size; 15 different sizes appear in all.",
-  "Of the 179 documents with a background rule on record, 85 ask for white; the other 94 do not ask for white alone, and 7 of those say the background must not be white.",
-  "Of the 112 documents whose rules mention glasses, 23 do not allow them at all.",
+  "212 passport, visa and ID documents from 68 countries are in the table, each read on the issuing authority's own page.",
+  "Of the 129 documents with a printed photo size on record, 75 are 35 x 45 mm, 21 are 51 x 51 mm (2 x 2 inches) and 33 are another size; 15 different sizes appear in all.",
+  "Of the 184 documents with a background rule on record, 87 ask for white; the other 97 do not ask for white alone, and 7 of those say the background must not be white.",
+  "Of the 114 documents whose rules mention glasses, 24 do not allow them at all.",
   "11 documents ask for a photo taken by a commercial photographer or studio, and 12 more say someone else must take it: no selfie.",
-  "95 documents publish a maximum file size for a digital photo, from 20 KB (Pakistani passport photo online) to 20,000 KB."
+  "99 documents publish a maximum file size for a digital photo, from 20 KB (Pakistani passport photo online) to 20,000 KB."
  ],
  "counts": {
-  "documents": 207,
-  "countries": 67,
-  "with_print_size": 127,
+  "documents": 212,
+  "countries": 68,
+  "with_print_size": 129,
   "print_sizes": 15,
-  "size_35x45": 74,
-  "size_51x51": 20,
-  "with_background": 179,
-  "background_white": 85,
+  "size_35x45": 75,
+  "size_51x51": 21,
+  "with_background": 184,
+  "background_white": 87,
   "background_not_white": 7,
-  "with_glasses_rule": 112,
-  "glasses_not_allowed": 23,
+  "with_glasses_rule": 114,
+  "glasses_not_allowed": 24,
   "taken_by_professional": 11,
   "taken_by_someone_else": 12,
-  "with_max_kb": 95,
+  "with_max_kb": 99,
   "smallest_max_kb": 20,
   "largest_max_kb": 20000,
   "smallest_max_kb_documents": [
@@ -58,6 +58,29 @@
   ]
  },
  "rows": [
+  {
+   "country": "Angola",
+   "country_code": "AO",
+   "document": "Angola e-Visa face photo upload",
+   "id": "ao_evisa",
+   "page_url": "https://winphoto.io/id/ao_evisa",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": 381,
+   "width_px_max": 571,
+   "height_px_min": 496,
+   "height_px_max": 744,
+   "file_formats": "jpeg",
+   "min_kb": null,
+   "max_kb": 200,
+   "background": "white",
+   "background_class": "white",
+   "glasses": null,
+   "taken_by": null,
+   "rules_read": "2026-12-03",
+   "source_url": "https://www.sme.ao/ao/perguntas-frequentes/evisa-english-version/"
+  },
   {
    "country": "Armenia",
    "country_code": "AM",
@@ -193,7 +216,7 @@
    "background_class": "light_grey",
    "glasses": "not_allowed",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://immi.homeaffairs.gov.au/help-text/evidence/Pages/et-h0369.aspx"
   },
   {
@@ -492,7 +515,7 @@
    "background_class": "any_plain_light",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-16",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html"
   },
   {
@@ -538,7 +561,7 @@
    "background_class": "white",
    "glasses": "allowed_no_glare",
    "taken_by": "professional",
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/card/photos.html"
   },
   {
@@ -584,7 +607,7 @@
    "background_class": "any_plain_light",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html"
   },
   {
@@ -607,7 +630,7 @@
    "background_class": "any_plain_light",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html"
   },
   {
@@ -630,7 +653,7 @@
    "background_class": "any_plain_light",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html"
   },
   {
@@ -676,7 +699,7 @@
    "background_class": "any_plain_light",
    "glasses": "allowed_no_glare",
    "taken_by": "professional",
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/citizenship-application-photograph-specifications/grant-online.html"
   },
   {
@@ -699,7 +722,7 @@
    "background_class": "any_plain_light",
    "glasses": "allowed_no_glare",
    "taken_by": "professional",
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html"
   },
   {
@@ -722,7 +745,7 @@
    "background_class": "any_plain_light",
    "glasses": "allowed_no_glare",
    "taken_by": "professional",
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html"
   },
   {
@@ -837,7 +860,7 @@
    "background_class": "white",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://cr.china-embassy.gov.cn/esp/lsyw/aviso/202312/t20231220_11207351.htm"
   },
   {
@@ -1113,7 +1136,7 @@
    "background_class": "light_not_white",
    "glasses": "allowed_no_glare",
    "taken_by": "professional",
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10619"
   },
   {
@@ -1136,7 +1159,7 @@
    "background_class": "light_not_white",
    "glasses": "allowed_no_glare",
    "taken_by": "professional",
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2209"
   },
   {
@@ -1412,7 +1435,7 @@
    "background_class": "white",
    "glasses": "only_if_needed",
    "taken_by": null,
-   "rules_read": "2026-11-17",
+   "rules_read": "2026-12-03",
    "source_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf"
   },
   {
@@ -1435,8 +1458,8 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-17",
-   "source_url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf"
+   "rules_read": "2026-12-03",
+   "source_url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf"
   },
   {
    "country": "India",
@@ -1556,6 +1579,29 @@
   {
    "country": "India",
    "country_code": "IN",
+   "document": "IGNOU admission photograph and signature (Indira Gandhi National Open University, online admission)",
+   "id": "in_ignou",
+   "page_url": "https://winphoto.io/id/in_ignou",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": null,
+   "width_px_max": null,
+   "height_px_min": null,
+   "height_px_max": null,
+   "file_formats": "jpeg",
+   "min_kb": null,
+   "max_kb": 100,
+   "background": "not stated in the FAQ",
+   "background_class": "any_plain_light",
+   "glasses": null,
+   "taken_by": null,
+   "rules_read": "2026-11-22",
+   "source_url": "https://ignouadmission.samarth.edu.in/index.php/site/faq"
+  },
+  {
+   "country": "India",
+   "country_code": "IN",
    "document": "India e-Visa (e-Tourist, e-Business, e-Medical, etc.) applicant photograph",
    "id": "in_evisa",
    "page_url": "https://winphoto.io/id/in_evisa",
@@ -1573,7 +1619,7 @@
    "background_class": "white",
    "glasses": "not_allowed",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-02",
    "source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html"
   },
   {
@@ -1596,7 +1642,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://tinpan.proteantech.in/downloads/pan/download/Form%2093.pdf"
   },
   {
@@ -1619,7 +1665,7 @@
    "background_class": "white",
    "glasses": "not_allowed",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf"
   },
   {
@@ -1665,8 +1711,31 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://indianvisaonline.gov.in/visa/instruction.html"
+  },
+  {
+   "country": "India",
+   "country_code": "IN",
+   "document": "Indian voter ID (EPIC) application photo (Election Commission Form 6 for new voters, Form 8 for a photo change)",
+   "id": "in_voter_id",
+   "page_url": "https://winphoto.io/id/in_voter_id",
+   "print_width_mm": 35.0,
+   "print_height_mm": 45.0,
+   "print_size_label": "4.5 cm x 3.5 cm (35 mm wide x 45 mm high)",
+   "width_px_min": null,
+   "width_px_max": null,
+   "height_px_min": null,
+   "height_px_max": null,
+   "file_formats": null,
+   "min_kb": null,
+   "max_kb": null,
+   "background": "white",
+   "background_class": "white",
+   "glasses": null,
+   "taken_by": null,
+   "rules_read": "2026-11-22",
+   "source_url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIpJRehlT17c%2BN6s7vduPYSRdf3oQe1LFtBmZxGioiOm6I3vTFlGyFwpL%2Blhcr2FD%2FFyhFicnbv7eW3HzYZPcAAT%2F0bQ4v6ii%2F7MQpeMgjhC7"
   },
   {
    "country": "India",
@@ -1688,7 +1757,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-17",
+   "rules_read": "2026-12-03",
    "source_url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf"
   },
   {
@@ -1780,7 +1849,7 @@
    "background_class": "light_not_white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://ociservices.gov.in/onlineOCI/faq"
   },
   {
@@ -1872,7 +1941,7 @@
    "background_class": "any_plain_light",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-20",
+   "rules_read": "2026-12-03",
    "source_url": "https://tgtet.aptonline.in/Documents/TGTET-Janury-2027-Information%20Bulletin.pdf"
   },
   {
@@ -1918,7 +1987,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-20",
+   "rules_read": "2026-12-03",
    "source_url": "https://upsconline.nic.in/caf/main-ARSA2J4Z.js"
   },
   {
@@ -1941,7 +2010,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://evisa.imigrasi.go.id/front/register/wna"
   },
   {
@@ -2372,13 +2441,13 @@
    "height_px_min": 720,
    "height_px_max": null,
    "file_formats": "jpeg",
-   "min_kb": null,
+   "min_kb": 500,
    "max_kb": 2000,
    "background": "white (FAQ); plain white or light grey, plain, even and uniform, no shadows or glare (upload instructions)",
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://kuwaitvisa.moi.gov.kw/assets/i18n/en.json"
   },
   {
@@ -2470,7 +2539,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": "professional",
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://malaysiavisa.imi.gov.my/assets/faq/howto-photo-upload.html"
   },
   {
@@ -2539,7 +2608,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20Fr.pdf"
   },
   {
@@ -2700,7 +2769,7 @@
    "background_class": "light_not_white",
    "glasses": "allowed_no_glare",
    "taken_by": "someone_else",
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/applying-online/uploading-documents-and-photos/visa-and-nzeta-photos/"
   },
   {
@@ -2746,7 +2815,7 @@
    "background_class": "any_plain_light",
    "glasses": "allowed_no_glare",
    "taken_by": "someone_else",
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.passports.govt.nz/passport-photos"
   },
   {
@@ -2792,7 +2861,7 @@
    "background_class": "light_not_white",
    "glasses": "allowed_no_glare",
    "taken_by": "someone_else",
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/applying-online/uploading-documents-and-photos/visa-and-nzeta-photos/"
   },
   {
@@ -3026,6 +3095,29 @@
    "source_url": "https://newyorkpcg.org/pcgny/consular-services/visa/"
   },
   {
+   "country": "Philippines",
+   "country_code": "PH",
+   "document": "Philippines e-Visa (evisa.gov.ph) ICAO photo upload",
+   "id": "ph_evisa",
+   "page_url": "https://winphoto.io/id/ph_evisa",
+   "print_width_mm": 51.0,
+   "print_height_mm": 51.0,
+   "print_size_label": "2 x 2 inches (digital upload)",
+   "width_px_min": null,
+   "width_px_max": null,
+   "height_px_min": null,
+   "height_px_max": null,
+   "file_formats": "jpeg png",
+   "min_kb": null,
+   "max_kb": 5000,
+   "background": "plain light",
+   "background_class": "any_plain_light",
+   "glasses": "allowed_no_glare",
+   "taken_by": null,
+   "rules_read": "2026-12-03",
+   "source_url": "https://evisa.gov.ph/"
+  },
+  {
    "country": "Poland",
    "country_code": "PL",
    "document": "Polish passport and ID card (dowód osobisty) photo: 35 x 45 mm print, or file for an online application",
@@ -3183,7 +3275,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-17",
+   "rules_read": "2026-12-03",
    "source_url": "https://visa.visitsaudi.com/Home/PhotoSpecifications"
   },
   {
@@ -3298,7 +3390,7 @@
    "background_class": "white",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.ica.gov.sg/photo-guidelines"
   },
   {
@@ -3459,7 +3551,7 @@
    "background_class": null,
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&category=&keyWord=&pageIndex=4&locale=EN"
   },
   {
@@ -3528,7 +3620,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.visa.go.kr/openPage.do?MENU_ID=10204&LANG_TYPE=EN"
   },
   {
@@ -3781,7 +3873,7 @@
    "background_class": "white",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.boca.gov.tw/cp-158-250-a5a40-2.html"
   },
   {
@@ -3850,7 +3942,7 @@
    "background_class": "white",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.thaievisa.go.th/visa/tourist-visa"
   },
   {
@@ -4011,7 +4103,7 @@
    "background_class": "white",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-03",
    "source_url": "https://icp.gov.ae/wp-content/themes/ica_v3/assets/images/servicesGuideEN2024.pdf"
   },
   {
@@ -4103,7 +4195,7 @@
    "background_class": "any_plain_light",
    "glasses": "only_if_needed",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-02",
    "source_url": "https://www.gov.uk/eta/apply"
   },
   {
@@ -4149,7 +4241,7 @@
    "background_class": "any_plain_light",
    "glasses": "allowed_no_glare",
    "taken_by": "someone_else",
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.gov.uk/photos-for-passports"
   },
   {
@@ -4172,7 +4264,7 @@
    "background_class": "cream_or_light_grey",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.gov.uk/photos-for-passports/photo-requirements"
   },
   {
@@ -4218,7 +4310,7 @@
    "background_class": "any_plain_light",
    "glasses": "only_if_needed",
    "taken_by": null,
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission"
   },
   {
@@ -4402,7 +4494,7 @@
    "background_class": null,
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-02",
    "source_url": "https://esta.cbp.dhs.gov/esta"
   },
   {
@@ -4615,6 +4707,29 @@
   {
    "country": "United States",
    "country_code": "US",
+   "document": "U.S. passport online renewal (digital photo upload)",
+   "id": "us_passport_online",
+   "page_url": "https://winphoto.io/id/us_passport_online",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": null,
+   "width_px_max": null,
+   "height_px_min": null,
+   "height_px_max": null,
+   "file_formats": "jpeg png heic heif",
+   "min_kb": 54,
+   "max_kb": 10000,
+   "background": "plain white or off-white, free of shadows, textures, objects or lines",
+   "background_class": "white_or_off_white",
+   "glasses": "not_allowed",
+   "taken_by": null,
+   "rules_read": "2026-11-04",
+   "source_url": "https://travel.state.gov/en/passports/renew-replace/online/upload-digital-photo.html"
+  },
+  {
+   "country": "United States",
+   "country_code": "US",
    "document": "U.S. travel document photos, Form I-131 (advance parole, TPS travel authorization, refugee travel document from abroad)",
    "id": "us_travel_document",
    "page_url": "https://winphoto.io/id/us_travel_document",
@@ -4770,7 +4885,7 @@
    "background_class": "white",
    "glasses": "not_allowed",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-02",
    "source_url": "https://evisa.gov.vn/instruction"
   },
   {

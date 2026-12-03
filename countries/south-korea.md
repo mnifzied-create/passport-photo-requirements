@@ -1,6 +1,6 @@
 # South Korea: passport, visa and ID photo requirements
 
-The photo rules of 7 South Korea documents, each read on the issuing authority's own page. Last read 2026-11-19. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 7 South Korea documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## EPS-TOPIK (Korean Language Test for the Employment Permit System, 고용허가제 한국어능력시험) application photo, printed and attached to the application sheet (HRD Korea)
 
@@ -12,7 +12,7 @@ The photo rules of 7 South Korea documents, each read on the issuing authority's
 
 ## South Korea K-ETA (Korea Electronic Travel Authorization) face photo
 
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&category=&keyWord=&pageIndex=4&locale=EN>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/kr_keta>
 
@@ -38,7 +38,7 @@ The photo rules of 7 South Korea documents, each read on the issuing authority's
 
 - **Photo size:** 3.5 cm x 4.5 cm (US posts: 2 x 2 in)
 - **Background:** white (Korea Visa Portal); the visa form and some embassies also accept off-white
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.visa.go.kr/openPage.do?MENU_ID=10204&LANG_TYPE=EN>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/kr_visa>
 

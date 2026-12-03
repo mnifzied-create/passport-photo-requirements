@@ -1,6 +1,6 @@
 # United Kingdom: passport, visa and ID photo requirements
 
-The photo rules of 10 United Kingdom documents, each read on the issuing authority's own page. Last read 2026-11-18. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 10 United Kingdom documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## Blue Badge (disabled person's parking badge), England: badge holder's photo for the GOV.UK online application or a council paper form
 
@@ -45,7 +45,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **File:** JPEG; 50–6000 KB
 - **Background:** plain light-coloured, in clear contrast to the person
 - **Glasses:** only if you have to wear them
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-02
 - **Official source:** <https://www.gov.uk/eta/apply>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_eta>
 
@@ -64,7 +64,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **Background:** plain light-coloured, in clear contrast to the face
 - **Glasses:** allowed with no tint and no glare
 - **Taken by:** someone else, not a selfie
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.gov.uk/photos-for-passports>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_passport_online>
 
@@ -73,7 +73,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **Photo size:** 35 mm wide x 45 mm high
 - **Background:** plain cream or light grey, in clear contrast to the face
 - **Glasses:** allowed with no tint and no glare
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.gov.uk/photos-for-passports/photo-requirements>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_passport_print>
 
@@ -89,7 +89,7 @@ The photo rules of 10 United Kingdom documents, each read on the issuing authori
 - **File:** JPEG; 50–6000 KB
 - **Background:** plain light-coloured, in clear contrast to you
 - **Glasses:** only if you have to wear them
-- **Rules read:** 2026-11-15
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/uk_visa_digital_photo>
 

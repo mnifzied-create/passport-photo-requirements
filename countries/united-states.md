@@ -1,6 +1,6 @@
 # United States: passport, visa and ID photo requirements
 
-The photo rules of 21 United States documents, each read on the issuing authority's own page. Last read 2026-11-18. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 22 United States documents, each read on the issuing authority's own page. Last read 2026-12-02. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## ACT test registration photo (ACT Education Corp., uploaded in MyACT; prints on the admission ticket)
 
@@ -55,7 +55,7 @@ The photo rules of 21 United States documents, each read on the issuing authorit
 
 ## ESTA (Visa Waiver Program travel authorization), selfie
 
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-02
 - **Official source:** <https://esta.cbp.dhs.gov/esta>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_esta>
 
@@ -128,6 +128,15 @@ The photo rules of 21 United States documents, each read on the issuing authorit
 - **Rules read:** 2026-11-04
 - **Official source:** <https://travel.state.gov/en/passports/apply/help/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_passport_baby>
+
+## U.S. passport online renewal (digital photo upload)
+
+- **File:** JPEG, PNG, HEIC, HEIF; 54–10000 KB
+- **Background:** plain white or off-white, free of shadows, textures, objects or lines
+- **Glasses:** not allowed
+- **Rules read:** 2026-11-04
+- **Official source:** <https://travel.state.gov/en/passports/renew-replace/online/upload-digital-photo.html>
+- **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_passport_online>
 
 ## U.S. travel document photos, Form I-131 (advance parole, TPS travel authorization, refugee travel document from abroad)
 

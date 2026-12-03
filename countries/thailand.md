@@ -1,6 +1,6 @@
 # Thailand: passport, visa and ID photo requirements
 
-The photo rules of 1 Thailand document, each read on the issuing authority's own page. Last read 2026-11-04. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 1 Thailand document, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## Thailand e-Visa (thaievisa.go.th) applicant photograph
 
@@ -8,7 +8,7 @@ The photo rules of 1 Thailand document, each read on the issuing authority's own
 - **File:** JPEG; up to 3000 KB
 - **Background:** white (Doha: white only; Singapore: plain white or off-white; Los Angeles: plain/blank/white)
 - **Glasses:** allowed with no tint and no glare
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.thaievisa.go.th/visa/tourist-visa>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/th_evisa>
 

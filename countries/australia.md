@@ -1,6 +1,6 @@
 # Australia: passport, visa and ID photo requirements
 
-The photo rules of 6 Australia documents, each read on the issuing authority's own page. Last read 2026-11-12. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 6 Australia documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## Australia Electronic Travel Authority (ETA, subclass 601), live photo in the app
 
@@ -41,7 +41,7 @@ The photo rules of 6 Australia documents, each read on the issuing authority's o
 - **File:** JPEG; 70–3500 KB
 - **Background:** neutral or light grey, contrasting with the face
 - **Glasses:** not allowed
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://immi.homeaffairs.gov.au/help-text/evidence/Pages/et-h0369.aspx>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/au_visa>
 

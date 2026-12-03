@@ -1,6 +1,6 @@
 # China: passport, visa and ID photo requirements
 
-The photo rules of 4 China documents, each read on the issuing authority's own page. Last read 2026-11-19. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 4 China documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## China residence permit for foreigners (外国人居留许可 / 外国人居留证件) photo: 33x48 mm print and 354-480 x 472-640 px digital
 
@@ -28,7 +28,7 @@ The photo rules of 4 China documents, each read on the issuing authority's own p
 - **File:** JPEG; 40–120 KB
 - **Background:** white (some posts: white or close to white), no border
 - **Glasses:** allowed with no tint and no glare
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://cr.china-embassy.gov.cn/esp/lsyw/aviso/202312/t20231220_11207351.htm>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/cn_visa>
 

@@ -1,6 +1,6 @@
 # France: passport, visa and ID photo requirements
 
-The photo rules of 3 France documents, each read on the issuing authority's own page. Last read 2026-11-18. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 3 France documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## French driving licence (permis de conduire) photo: e-photo code (photo-signature numérique) online, or a printed photo on the photo-signature form
 
@@ -18,7 +18,7 @@ The photo rules of 3 France documents, each read on the issuing authority's own 
 - **Background:** plain, light colour (light blue or light grey for example); white is forbidden
 - **Glasses:** allowed with no tint and no glare
 - **Taken by:** a commercial photographer or studio
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.service-public.gouv.fr/particuliers/vosdroits/F10619>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/fr_passport>
 
@@ -28,7 +28,7 @@ The photo rules of 3 France documents, each read on the issuing authority's own 
 - **Background:** plain, light colour (light blue or light grey for example); white is forbidden
 - **Glasses:** allowed with no tint and no glare
 - **Taken by:** a commercial photographer or studio
-- **Rules read:** 2026-11-15
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.service-public.gouv.fr/particuliers/vosdroits/F2209>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/fr_titre_sejour>
 

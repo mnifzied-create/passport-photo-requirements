@@ -1,6 +1,6 @@
 # New Zealand: passport, visa and ID photo requirements
 
-The photo rules of 6 New Zealand documents, each read on the issuing authority's own page. Last read 2026-11-18. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 6 New Zealand documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## Kiwi Access Card (formerly the 18+ Card), Hospitality New Zealand: printed photos for the paper application
 
@@ -19,7 +19,7 @@ The photo rules of 6 New Zealand documents, each read on the issuing authority's
 - **Background:** plain and neutral, good contrast with the face; INZ photographer guide: plain, light-coloured (not white)
 - **Glasses:** allowed with no tint and no glare
 - **Taken by:** someone else, not a selfie
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/applying-online/uploading-documents-and-photos/visa-and-nzeta-photos/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/nz_nzeta>
 
@@ -39,7 +39,7 @@ The photo rules of 6 New Zealand documents, each read on the issuing authority's
 - **Background:** plain, light-coloured, strong contrast with the face, no shadows or objects
 - **Glasses:** allowed with no tint and no glare
 - **Taken by:** someone else, not a selfie
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.passports.govt.nz/passport-photos>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/nz_passport>
 
@@ -60,7 +60,7 @@ The photo rules of 6 New Zealand documents, each read on the issuing authority's
 - **Background:** plain and neutral, good contrast with the face; INZ photographer guide: plain, light-coloured (not white)
 - **Glasses:** allowed with no tint and no glare
 - **Taken by:** someone else, not a selfie
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/applying-online/uploading-documents-and-photos/visa-and-nzeta-photos/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/nz_visa>
 

@@ -1,13 +1,13 @@
 # India: passport, visa and ID photo requirements
 
-The photo rules of 23 India documents, each read on the issuing authority's own page. Last read 2026-11-20. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 25 India documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## All India Sainik Schools Entrance Examination (AISSEE) application photograph, signature and left-hand thumb impression
 
 - **File:** JPEG; 10–200 KB
 - **Background:** white
 - **Glasses:** only if you have to wear them
-- **Rules read:** 2026-11-17
+- **Rules read:** 2026-12-03
 - **Official source:** <https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_aissee>
 
@@ -15,8 +15,8 @@ The photo rules of 23 India documents, each read on the issuing authority's own 
 
 - **File:** JPEG; 10–200 KB
 - **Background:** white
-- **Rules read:** 2026-11-17
-- **Official source:** <https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf>
+- **Rules read:** 2026-12-03
+- **Official source:** <https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_cmat>
 
 ## CTET application photograph and signature (Central Teacher Eligibility Test, CBSE)
@@ -63,12 +63,20 @@ The photo rules of 23 India documents, each read on the issuing authority's own 
 - **Official source:** <https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_ibps>
 
+## IGNOU admission photograph and signature (Indira Gandhi National Open University, online admission)
+
+- **File:** JPEG; up to 100 KB
+- **Background:** not stated in the FAQ
+- **Rules read:** 2026-11-22
+- **Official source:** <https://ignouadmission.samarth.edu.in/index.php/site/faq>
+- **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_ignou>
+
 ## India e-Visa (e-Tourist, e-Business, e-Medical, etc.) applicant photograph
 
 - **File:** JPEG; 10–1000 KB
 - **Background:** plain light coloured or white
 - **Glasses:** not allowed
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-02
 - **Official source:** <https://indianvisaonline.gov.in/evisa/tvoa.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_evisa>
 
@@ -76,7 +84,7 @@ The photo rules of 23 India documents, each read on the issuing authority's own 
 
 - **Photo size:** 4.5 cm x 3.5 cm (35 mm wide x 45 mm high)
 - **Background:** white
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://tinpan.proteantech.in/downloads/pan/download/Form%2093.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_pan_card>
 
@@ -86,7 +94,7 @@ The photo rules of 23 India documents, each read on the issuing authority's own 
 - **File:** up to 250 KB
 - **Background:** plain white
 - **Glasses:** not allowed
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_passport>
 
@@ -104,15 +112,23 @@ The photo rules of 23 India documents, each read on the issuing authority's own 
 - **Photo size:** 2 x 2 inches; 350–1000 x 350–1000 px
 - **File:** JPEG; 10–300 KB
 - **Background:** plain light coloured or white (portal); plain white, no borders (High Commission in Ottawa)
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://indianvisaonline.gov.in/visa/instruction.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_visa_regular>
+
+## Indian voter ID (EPIC) application photo (Election Commission Form 6 for new voters, Form 8 for a photo change)
+
+- **Photo size:** 4.5 cm x 3.5 cm (35 mm wide x 45 mm high)
+- **Background:** white
+- **Rules read:** 2026-11-22
+- **Official source:** <https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIpJRehlT17c%2BN6s7vduPYSRdf3oQe1LFtBmZxGioiOm6I3vTFlGyFwpL%2Blhcr2FD%2FFyhFicnbv7eW3HzYZPcAAT%2F0bQ4v6ii%2F7MQpeMgjhC7>
+- **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_voter_id>
 
 ## JEE (Main) application form photograph and signature (National Testing Agency)
 
 - **File:** JPEG; 10–200 KB
 - **Background:** white
-- **Rules read:** 2026-11-17
+- **Rules read:** 2026-12-03
 - **Official source:** <https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_jee_main>
 
@@ -145,7 +161,7 @@ The photo rules of 23 India documents, each read on the issuing authority's own 
 - **Photo size:** square, not less than 51 x 51 mm; 200–900 x 200–900 px
 - **File:** JPEG; up to 200 KB
 - **Background:** plain light colour, NOT white, no border
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://ociservices.gov.in/onlineOCI/faq>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_oci>
 
@@ -178,7 +194,7 @@ The photo rules of 23 India documents, each read on the issuing authority's own 
 
 - **File:** JPEG; up to 500 KB
 - **Background:** not stated in the bulletin
-- **Rules read:** 2026-11-20
+- **Rules read:** 2026-12-03
 - **Official source:** <https://tgtet.aptonline.in/Documents/TGTET-Janury-2027-Information%20Bulletin.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_tg_tet>
 
@@ -194,7 +210,7 @@ The photo rules of 23 India documents, each read on the issuing authority's own 
 
 - **File:** JPEG; 20–200 KB
 - **Background:** plain white
-- **Rules read:** 2026-11-20
+- **Rules read:** 2026-12-03
 - **Official source:** <https://upsconline.nic.in/caf/main-ARSA2J4Z.js>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_upsc>
 

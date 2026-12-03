@@ -1,6 +1,6 @@
 # Vietnam: passport, visa and ID photo requirements
 
-The photo rules of 3 Vietnam documents, each read on the issuing authority's own page. Last read 2026-11-19. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 3 Vietnam documents, each read on the issuing authority's own page. Last read 2026-12-02. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## Vietnam e-Visa (evisa.gov.vn) applicant portrait photo
 
@@ -8,7 +8,7 @@ The photo rules of 3 Vietnam documents, each read on the issuing authority's own
 - **File:** JPEG; up to 2000 KB
 - **Background:** white
 - **Glasses:** not allowed
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-02
 - **Official source:** <https://evisa.gov.vn/instruction>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/vn_evisa>
 

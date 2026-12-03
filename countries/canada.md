@@ -1,6 +1,6 @@
 # Canada: passport, visa and ID photo requirements
 
-The photo rules of 14 Canada documents, each read on the issuing authority's own page. Last read 2026-11-18. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 14 Canada documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## Canada Electronic Travel Authorization (eTA), no photo
 
@@ -13,7 +13,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Photo size:** at least 35 mm x 45 mm
 - **Background:** plain white or light-coloured
 - **Glasses:** allowed with no tint and no glare
-- **Rules read:** 2026-11-16
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_visitor_visa>
 
@@ -34,7 +34,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Background:** plain, untextured and white
 - **Glasses:** allowed with no tint and no glare
 - **Taken by:** a commercial photographer or studio
-- **Rules read:** 2026-11-15
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/card/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_pr_card>
 
@@ -53,7 +53,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Photo size:** at least 35 mm x 45 mm
 - **Background:** plain white or light-coloured
 - **Glasses:** allowed with no tint and no glare
-- **Rules read:** 2026-11-15
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_study_permit>
 
@@ -62,7 +62,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Photo size:** at least 35 mm x 45 mm
 - **Background:** plain white or light-coloured
 - **Glasses:** allowed with no tint and no glare
-- **Rules read:** 2026-11-15
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_super_visa>
 
@@ -71,7 +71,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Photo size:** at least 35 mm x 45 mm
 - **Background:** plain white or light-coloured
 - **Glasses:** allowed with no tint and no glare
-- **Rules read:** 2026-11-15
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/temporary-resident-visa-application-photograph-specifications.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_work_permit>
 
@@ -91,7 +91,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Background:** plain white or light-coloured, with a clear difference between the face and the background
 - **Glasses:** allowed with no tint and no glare
 - **Taken by:** a commercial photographer or studio
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/citizenship-application-photograph-specifications/grant-online.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_citizenship>
 
@@ -101,7 +101,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Background:** plain white or light-coloured, clear difference between face and background
 - **Glasses:** allowed with no tint and no glare
 - **Taken by:** a commercial photographer or studio
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_passport>
 
@@ -112,7 +112,7 @@ The photo rules of 14 Canada documents, each read on the issuing authority's own
 - **Background:** plain white or light-coloured, clear difference between face and background
 - **Glasses:** allowed with no tint and no glare
 - **Taken by:** a commercial photographer or studio
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/photos.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ca_passport_online_renewal>
 

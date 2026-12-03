@@ -1,6 +1,6 @@
 # Singapore: passport, visa and ID photo requirements
 
-The photo rules of 7 Singapore documents, each read on the issuing authority's own page. Last read 2026-11-18. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 7 Singapore documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## Singapore Long-Term Visit Pass (LTVP) application photo (ICA e-Service upload, 400 x 514 px)
 
@@ -35,7 +35,7 @@ The photo rules of 7 Singapore documents, each read on the issuing authority's o
 - **File:** JPEG, PNG, HEIC, HEIF; up to 8000 KB
 - **Background:** plain white, no shadows
 - **Glasses:** allowed with no tint and no glare
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.ica.gov.sg/photo-guidelines>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/sg_visa>
 
