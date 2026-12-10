@@ -1,8 +1,8 @@
 {
- "title": "Passport and visa photo sizes of the world: 215 documents, each from the official rule",
+ "title": "Passport and visa photo sizes of the world: 225 documents, each from the official rule",
  "url": "https://winphoto.io/id/photo-sizes",
- "data_as_of": "2026-12-03",
- "documents": 215,
+ "data_as_of": "2026-12-09",
+ "documents": 225,
  "method": "Every row is read from the issuing authority's own page, linked in source_url, on the date in rules_read. A null is a rule the official page does not state. Only the issuing authority decides whether a photo is accepted.",
  "reuse": "You may quote or reuse this table with a link to this page.",
  "columns": [
@@ -29,30 +29,30 @@
   "source_url"
  ],
  "findings": [
-  "215 passport, visa and ID documents from 71 countries are in the table, each read on the issuing authority's own page.",
+  "225 passport, visa and ID documents from 73 countries are in the table, each read on the issuing authority's own page.",
   "Of the 129 documents with a printed photo size on record, 75 are 35 x 45 mm, 21 are 51 x 51 mm (2 x 2 inches) and 33 are another size; 15 different sizes appear in all.",
-  "Of the 185 documents with a background rule on record, 88 ask for white; the other 97 do not ask for white alone, and 7 of those say the background must not be white.",
-  "Of the 114 documents whose rules mention glasses, 24 do not allow them at all.",
+  "Of the 194 documents with a background rule on record, 89 ask for white; the other 105 do not ask for white alone, and 7 of those say the background must not be white.",
+  "Of the 119 documents whose rules mention glasses, 24 do not allow them at all.",
   "11 documents ask for a photo taken by a commercial photographer or studio, and 12 more say someone else must take it: no selfie.",
-  "102 documents publish a maximum file size for a digital photo, from 20 KB (Pakistani passport photo online) to 20,000 KB."
+  "109 documents publish a maximum file size for a digital photo, from 20 KB (Pakistani passport photo online) to 25,000 KB."
  ],
  "counts": {
-  "documents": 215,
-  "countries": 71,
+  "documents": 225,
+  "countries": 73,
   "with_print_size": 129,
   "print_sizes": 15,
   "size_35x45": 75,
   "size_51x51": 21,
-  "with_background": 185,
-  "background_white": 88,
+  "with_background": 194,
+  "background_white": 89,
   "background_not_white": 7,
-  "with_glasses_rule": 114,
+  "with_glasses_rule": 119,
   "glasses_not_allowed": 24,
   "taken_by_professional": 11,
   "taken_by_someone_else": 12,
-  "with_max_kb": 102,
+  "with_max_kb": 109,
   "smallest_max_kb": 20,
-  "largest_max_kb": 20000,
+  "largest_max_kb": 25000,
   "smallest_max_kb_documents": [
    "Pakistani passport photo online"
   ]
@@ -147,7 +147,7 @@
    "background_class": "light_grey",
    "glasses": "not_allowed",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://immi.homeaffairs.gov.au/citizenship/photo-requirements-for-citizenship-applications"
   },
   {
@@ -285,7 +285,7 @@
    "background_class": "light_grey",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-03",
    "source_url": "https://www.bmi.gv.at/607/passbild_kriterien.html"
   },
   {
@@ -308,7 +308,7 @@
    "background_class": "light_grey",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-04",
    "source_url": "https://www.bmi.gv.at/312_en/05/start.html"
   },
   {
@@ -331,8 +331,31 @@
    "background_class": "light_grey",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-04",
    "source_url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/visum_fuer_oesterreich/Seite.3550010"
+  },
+  {
+   "country": "Bahamas",
+   "country_code": "BS",
+   "document": "Bahamas eVisa (evisa.mofa.gov.bs) digital photo upload",
+   "id": "bs_evisa",
+   "page_url": "https://winphoto.io/id/bs_evisa",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": 480,
+   "width_px_max": 4800,
+   "height_px_min": 640,
+   "height_px_max": 6400,
+   "file_formats": "jpeg png",
+   "min_kb": 15,
+   "max_kb": 7500,
+   "background": "not stated in the eVisa FAQ",
+   "background_class": "any_plain_light",
+   "glasses": null,
+   "taken_by": null,
+   "rules_read": "2026-12-05",
+   "source_url": "https://evisa.mofa.gov.bs/bs-evics-entitlement-online-ui/resources/docs/FAQ.pdf"
   },
   {
    "country": "Bangladesh",
@@ -975,7 +998,7 @@
    "background_class": "any_plain_light",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-16",
+   "rules_read": "2026-12-07",
    "source_url": "https://evisa.gouv.cd/build/assets/appearance-C17ERn_j.js"
   },
   {
@@ -1046,6 +1069,29 @@
    "taken_by": null,
    "rules_read": "2026-11-16",
    "source_url": "https://www.evisa.gouv.dj/applicant-api/assets/i18n/en.json"
+  },
+  {
+   "country": "Estonia",
+   "country_code": "EE",
+   "document": "Estonia e-Residency photo (the digital face photo uploaded with an e-Residency application to the Police and Border Guard Board)",
+   "id": "ee_e_residency",
+   "page_url": "https://winphoto.io/id/ee_e_residency",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": 1300,
+   "width_px_max": 6000,
+   "height_px_min": 1600,
+   "height_px_max": 7380,
+   "file_formats": "jpeg",
+   "min_kb": 1024,
+   "max_kb": 5000,
+   "background": "plain, light-coloured, in clear contrast to you, no shadows",
+   "background_class": "any_plain_light",
+   "glasses": "allowed_no_glare",
+   "taken_by": null,
+   "rules_read": "2026-12-09",
+   "source_url": "https://eresident.politsei.ee/photo-requirements"
   },
   {
    "country": "Ethiopia",
@@ -1435,7 +1481,7 @@
    "background_class": "white",
    "glasses": "only_if_needed",
    "taken_by": null,
-   "rules_read": "2026-12-03",
+   "rules_read": "2026-12-06",
    "source_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf"
   },
   {
@@ -1619,7 +1665,7 @@
    "background_class": "white",
    "glasses": "not_allowed",
    "taken_by": null,
-   "rules_read": "2026-12-02",
+   "rules_read": "2026-12-05",
    "source_url": "https://indianvisaonline.gov.in/evisa/tvoa.html"
   },
   {
@@ -1849,7 +1895,7 @@
    "background_class": "light_not_white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-12-03",
+   "rules_read": "2026-12-09",
    "source_url": "https://ociservices.gov.in/onlineOCI/faq"
   },
   {
@@ -1895,7 +1941,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-20",
+   "rules_read": "2026-12-06",
    "source_url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611142125034006.pdf"
   },
   {
@@ -2010,7 +2056,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-12-03",
+   "rules_read": "2026-12-06",
    "source_url": "https://evisa.imigrasi.go.id/front/register/wna"
   },
   {
@@ -2240,7 +2286,7 @@
    "background_class": "any_plain_light",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-16",
+   "rules_read": "2026-12-07",
    "source_url": "https://www.evisa.mofa.go.jp/index"
   },
   {
@@ -2815,7 +2861,7 @@
    "background_class": "any_plain_light",
    "glasses": "allowed_no_glare",
    "taken_by": "someone_else",
-   "rules_read": "2026-12-03",
+   "rules_read": "2026-12-05",
    "source_url": "https://www.passports.govt.nz/passport-photos"
   },
   {
@@ -2884,7 +2930,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-05",
+   "rules_read": "2026-12-07",
    "source_url": "https://evisa.immigration.gov.ng/main.7e21c8995d415cf6ea53.js"
   },
   {
@@ -2907,7 +2953,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-06",
    "source_url": "https://passportintl.immigration.gov.ng/image-compliance"
   },
   {
@@ -2953,7 +2999,7 @@
    "background_class": "any_plain_light",
    "glasses": "not_allowed",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-07",
    "source_url": "https://evisa.rop.gov.om/eVisaSponsoredUnsponsored/help/en/Attach_Document_Guide/attachment_guide_en.htm"
   },
   {
@@ -3091,7 +3137,7 @@
    "background_class": "white",
    "glasses": "not_allowed",
    "taken_by": null,
-   "rules_read": "2026-11-04",
+   "rules_read": "2026-12-04",
    "source_url": "https://newyorkpcg.org/pcgny/consular-services/visa/"
   },
   {
@@ -3344,7 +3390,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-07",
    "source_url": "https://www.ica.gov.sg/docs/default-source/ica/ipses/ltvp-document-checklist.pdf"
   },
   {
@@ -3367,7 +3413,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-18",
+   "rules_read": "2026-12-07",
    "source_url": "https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/student-s-pass/student%27s-pass-application-renewal/institutes-of-higher-learning"
   },
   {
@@ -3390,7 +3436,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-07",
    "source_url": "https://www.ica.gov.sg/docs/default-source/ica/ipses/sc-document-checklist.pdf"
   },
   {
@@ -3413,7 +3459,7 @@
    "background_class": "white",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-12-03",
+   "rules_read": "2026-12-07",
    "source_url": "https://www.ica.gov.sg/photo-guidelines"
   },
   {
@@ -3436,7 +3482,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-07",
    "source_url": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/identity-card/identity-card-re-registration-for-30-55-year-olds"
   },
   {
@@ -3459,7 +3505,7 @@
    "background_class": "white",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-11-12",
+   "rules_read": "2026-12-07",
    "source_url": "https://www.ica.gov.sg/information-and-e-services/identity-card-and-passport/singapore-passport/singapore-passport-application"
   },
   {
@@ -3482,7 +3528,7 @@
    "background_class": "white",
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-11-15",
+   "rules_read": "2026-12-07",
    "source_url": "https://www.ica.gov.sg/docs/default-source/ica/ipses/pr-document-checklist.pdf"
   },
   {
@@ -3574,7 +3620,7 @@
    "background_class": null,
    "glasses": null,
    "taken_by": null,
-   "rules_read": "2026-12-03",
+   "rules_read": "2026-12-05",
    "source_url": "https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&category=&keyWord=&pageIndex=4&locale=EN"
   },
   {
@@ -4149,7 +4195,7 @@
    "background_class": "white",
    "glasses": "allowed_no_glare",
    "taken_by": null,
-   "rules_read": "2026-12-03",
+   "rules_read": "2026-12-06",
    "source_url": "https://icp.gov.ae/wp-content/themes/ica_v3/assets/images/servicesGuideEN2024.pdf"
   },
   {
@@ -4174,6 +4220,52 @@
    "taken_by": "someone_else",
    "rules_read": "2026-11-18",
    "source_url": "https://www.gov.uk/apply-blue-badge"
+  },
+  {
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "document": "CSCS card photo (Construction Skills Certification Scheme): the passport style photo uploaded with an application",
+   "id": "uk_cscs_card",
+   "page_url": "https://winphoto.io/id/uk_cscs_card",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": null,
+   "width_px_max": null,
+   "height_px_min": null,
+   "height_px_max": null,
+   "file_formats": "jpeg",
+   "min_kb": null,
+   "max_kb": null,
+   "background": "plain white, in clear contrast to the applicant",
+   "background_class": "white",
+   "glasses": "allowed_no_glare",
+   "taken_by": null,
+   "rules_read": "2026-12-07",
+   "source_url": "https://www.cscs.uk.com/photo-requirements/"
+  },
+  {
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "document": "CitizenCard photo (UK proof of age and ID card): the photo uploaded with an online application",
+   "id": "uk_citizencard",
+   "page_url": "https://winphoto.io/id/uk_citizencard",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": 720,
+   "width_px_max": null,
+   "height_px_min": 1280,
+   "height_px_max": null,
+   "file_formats": "jpeg",
+   "min_kb": null,
+   "max_kb": 25000,
+   "background": "plain, light-coloured, in clear contrast to you, no shadows",
+   "background_class": "any_plain_light",
+   "glasses": "allowed_no_glare",
+   "taken_by": null,
+   "rules_read": "2026-12-07",
+   "source_url": "https://www.citizencard.com/photo-guidance"
   },
   {
    "country": "United Kingdom",
@@ -4220,6 +4312,75 @@
    "taken_by": null,
    "rules_read": "2026-11-18",
    "source_url": "https://www.freedompass.org/apply-pass/older-persons-freedom-pass/what-i-need-apply"
+  },
+  {
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "document": "Railcard photo (railcard.co.uk): the photo uploaded for a 16-25, 26-30, Two Together, Family & Friends or other Railcard",
+   "id": "uk_railcard",
+   "page_url": "https://winphoto.io/id/uk_railcard",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": null,
+   "width_px_max": null,
+   "height_px_min": null,
+   "height_px_max": null,
+   "file_formats": "jpeg png gif",
+   "min_kb": null,
+   "max_kb": 5000,
+   "background": "plain, light",
+   "background_class": "any_plain_light",
+   "glasses": null,
+   "taken_by": null,
+   "rules_read": "2026-12-07",
+   "source_url": "https://www.railcard.co.uk/help/"
+  },
+  {
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "document": "Scottish National Entitlement Card photo (60+ and disabled bus pass, Young Scot and young persons' cards): the photo uploaded on getyournec.scot",
+   "id": "uk_scotland_nec",
+   "page_url": "https://winphoto.io/id/uk_scotland_nec",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": 600,
+   "width_px_max": null,
+   "height_px_min": 750,
+   "height_px_max": null,
+   "file_formats": null,
+   "min_kb": 50,
+   "max_kb": 10000,
+   "background": "plain, light-coloured, in clear contrast to you, no other people, objects or shadows",
+   "background_class": "any_plain_light",
+   "glasses": "allowed_no_glare",
+   "taken_by": null,
+   "rules_read": "2026-12-07",
+   "source_url": "https://getyournec.scot/nec/pages/content/help"
+  },
+  {
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "document": "TOTUM card photo (student discount card, and TOTUM + PASS ID): the photo uploaded when you join",
+   "id": "uk_totum_card",
+   "page_url": "https://winphoto.io/id/uk_totum_card",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": 600,
+   "width_px_max": null,
+   "height_px_min": 750,
+   "height_px_max": null,
+   "file_formats": null,
+   "min_kb": 50,
+   "max_kb": 10000,
+   "background": "plain, light coloured, no shadows, no other people or objects in front or behind",
+   "background_class": "any_plain_light",
+   "glasses": null,
+   "taken_by": null,
+   "rules_read": "2026-12-09",
+   "source_url": "https://help.totum.com/support/solutions/articles/47001123116-taking-or-uploading-the-right-photo"
   },
   {
    "country": "United Kingdom",
@@ -4287,7 +4448,7 @@
    "background_class": "any_plain_light",
    "glasses": "allowed_no_glare",
    "taken_by": "someone_else",
-   "rules_read": "2026-12-03",
+   "rules_read": "2026-12-04",
    "source_url": "https://www.gov.uk/photos-for-passports"
   },
   {
@@ -4358,6 +4519,29 @@
    "taken_by": null,
    "rules_read": "2026-12-03",
    "source_url": "https://www.gov.uk/guidance/how-to-take-a-photo-for-a-visa-application-or-permission"
+  },
+  {
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "document": "Wales Concessionary Travel Card photo (60+ and disabled person's bus pass): the passport-style photo uploaded on portal.tfw.wales",
+   "id": "uk_wales_travel_card",
+   "page_url": "https://winphoto.io/id/uk_wales_travel_card",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": null,
+   "width_px_max": null,
+   "height_px_min": null,
+   "height_px_max": null,
+   "file_formats": null,
+   "min_kb": null,
+   "max_kb": null,
+   "background": "plain, light-coloured, no shadows behind you",
+   "background_class": "any_plain_light",
+   "glasses": null,
+   "taken_by": null,
+   "rules_read": "2026-12-09",
+   "source_url": "https://tfw.wales/travelcard/faq"
   },
   {
    "country": "United Kingdom (Northern Ireland)",
@@ -4523,6 +4707,29 @@
   {
    "country": "United States",
    "country_code": "US",
+   "document": "ERAS residency application photo (MyERAS portal, uploaded by U.S. medical graduates)",
+   "id": "us_eras",
+   "page_url": "https://winphoto.io/id/us_eras",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": null,
+   "width_px_max": null,
+   "height_px_min": null,
+   "height_px_max": null,
+   "file_formats": "jpeg png",
+   "min_kb": null,
+   "max_kb": 150,
+   "background": null,
+   "background_class": null,
+   "glasses": null,
+   "taken_by": null,
+   "rules_read": "2026-12-09",
+   "source_url": "https://students-residents.aamc.org/applying-residencies-eras/publication-chapters/photo"
+  },
+  {
+   "country": "United States",
+   "country_code": "US",
    "document": "ESTA (Visa Waiver Program travel authorization), selfie",
    "id": "us_esta",
    "page_url": "https://winphoto.io/id/us_esta",
@@ -4588,6 +4795,29 @@
    "taken_by": null,
    "rules_read": "2026-12-03",
    "source_url": "https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf"
+  },
+  {
+   "country": "United States",
+   "country_code": "US",
+   "document": "LSAT registration photo (Law School Admission Council, uploaded to your LSAC JD Services account; prints on the admission ticket)",
+   "id": "us_lsat",
+   "page_url": "https://winphoto.io/id/us_lsat",
+   "print_width_mm": null,
+   "print_height_mm": null,
+   "print_size_label": null,
+   "width_px_min": 195,
+   "width_px_max": null,
+   "height_px_min": 195,
+   "height_px_max": null,
+   "file_formats": "jpeg png gif",
+   "min_kb": null,
+   "max_kb": null,
+   "background": "plain, not obscuring your identity",
+   "background_class": "any_plain_light",
+   "glasses": "allowed_no_glare",
+   "taken_by": null,
+   "rules_read": "2026-12-07",
+   "source_url": "https://www.lsac.org/lsat/lsat-photo-requirements"
   },
   {
    "country": "United States",
@@ -4931,7 +5161,7 @@
    "background_class": "white",
    "glasses": "not_allowed",
    "taken_by": null,
-   "rules_read": "2026-12-02",
+   "rules_read": "2026-12-05",
    "source_url": "https://evisa.gov.vn/instruction"
   },
   {

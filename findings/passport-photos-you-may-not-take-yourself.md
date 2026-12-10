@@ -4,7 +4,7 @@
 
 Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id). Data: [CC BY 4.0](../LICENSE).
 
-Most official photo rules say what the photo must look like, not who takes it. Of the 215 documents in WinPhoto ID's table, 11 ask for a photo taken by a commercial photographer or studio, and 12 more say someone else must take it, which rules out a selfie. The rules were read between 4 November 2026 and 3 December 2026. Only the issuing authority decides whether a photo is accepted.
+Most official photo rules say what the photo must look like, not who takes it. Of the 225 documents in WinPhoto ID's table, 11 ask for a photo taken by a commercial photographer or studio, and 12 more say someone else must take it, which rules out a selfie. The rules were read between 4 November 2026 and 5 December 2026. Only the issuing authority decides whether a photo is accepted.
 
 ## Photos that must come from a photographer or studio
 
@@ -35,19 +35,19 @@ These rules ask for a photo another person takes: a photo you take of yourself, 
 | New Zealand | [Kiwi Access Card photo](https://winphoto.io/id/nz_kiwi_access_card) | 18 Nov 2026 |
 | New Zealand | [New Zealand visa photo](https://winphoto.io/id/nz_visa) | 3 Dec 2026 |
 | New Zealand | [NZ baby passport photo](https://winphoto.io/id/nz_passport_baby) | 4 Nov 2026 |
-| New Zealand | [NZ passport photo](https://winphoto.io/id/nz_passport) | 3 Dec 2026 |
+| New Zealand | [NZ passport photo](https://winphoto.io/id/nz_passport) | 5 Dec 2026 |
 | New Zealand | [NZeTA photo](https://winphoto.io/id/nz_nzeta) | 3 Dec 2026 |
 | Turkey (Türkiye) | [Turkey residence permit photo](https://winphoto.io/id/tr_residence_permit) | 4 Nov 2026 |
 | United Kingdom | [UK Blue Badge photo](https://winphoto.io/id/uk_blue_badge) | 18 Nov 2026 |
-| United Kingdom | [UK passport photo online](https://winphoto.io/id/uk_passport_online) | 3 Dec 2026 |
+| United Kingdom | [UK passport photo online](https://winphoto.io/id/uk_passport_online) | 4 Dec 2026 |
 
 ## Everywhere else
 
-The other 192 documents in the table set no such limit: their rules say nothing about who takes the photo, allow anyone to, or have the authority take it when you apply; each document's page says which.
+The other 202 documents in the table set no such limit: their rules say nothing about who takes the photo, allow anyone to, or have the authority take it when you apply; each document's page says which.
 
 ## Where the figures come from
 
-Each row is one document in WinPhoto ID's table of 215 passport, visa and ID photo rules, read on the issuing authority's own page; the date in each row is the day that page was read. The whole table is [on one page](https://winphoto.io/id/photo-sizes), and the same data is open on GitHub under CC BY 4.0: [passport-photo-requirements](https://github.com/mnifzied-create/passport-photo-requirements). Only the issuing authority decides whether a photo is accepted. Each document's page links its official source, and most have a [free photo checker](https://winphoto.io/id) that measures your photo against those rules, in your browser.
+Each row is one document in WinPhoto ID's table of 225 passport, visa and ID photo rules, read on the issuing authority's own page; the date in each row is the day that page was read. The whole table is [on one page](https://winphoto.io/id/photo-sizes), and the same data is open on GitHub under CC BY 4.0: [passport-photo-requirements](https://github.com/mnifzied-create/passport-photo-requirements). Only the issuing authority decides whether a photo is accepted. Each document's page links its official source, and most have a [free photo checker](https://winphoto.io/id) that measures your photo against those rules, in your browser.
 
 ## Questions
 

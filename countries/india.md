@@ -1,6 +1,6 @@
 # India: passport, visa and ID photo requirements
 
-The photo rules of 25 India documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 25 India documents, each read on the issuing authority's own page. Last read 2026-12-09. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 [![India passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/india/photo.png)](https://winphoto.io/id/country/india)
 
@@ -9,7 +9,7 @@ The photo rules of 25 India documents, each read on the issuing authority's own 
 - **File:** JPEG; 10–200 KB
 - **Background:** white
 - **Glasses:** only if you have to wear them
-- **Rules read:** 2026-12-03
+- **Rules read:** 2026-12-06
 - **Official source:** <https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_aissee>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/in_aissee/photo.png>
@@ -86,7 +86,7 @@ The photo rules of 25 India documents, each read on the issuing authority's own 
 - **File:** JPEG; 10–1000 KB
 - **Background:** plain light coloured or white
 - **Glasses:** not allowed
-- **Rules read:** 2026-12-02
+- **Rules read:** 2026-12-05
 - **Official source:** <https://indianvisaonline.gov.in/evisa/tvoa.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_evisa>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/in_evisa/photo.png>
@@ -181,7 +181,7 @@ The photo rules of 25 India documents, each read on the issuing authority's own 
 - **Photo size:** square, not less than 51 x 51 mm; 200–900 x 200–900 px
 - **File:** JPEG; up to 200 KB
 - **Background:** plain light colour, NOT white, no border
-- **Rules read:** 2026-12-03
+- **Rules read:** 2026-12-09
 - **Official source:** <https://ociservices.gov.in/onlineOCI/faq>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_oci>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/in_oci/photo.png>
@@ -201,7 +201,7 @@ The photo rules of 25 India documents, each read on the issuing authority's own 
 
 - **File:** JPEG; 10–200 KB
 - **Background:** white
-- **Rules read:** 2026-11-20
+- **Rules read:** 2026-12-06
 - **Official source:** <https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611142125034006.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/in_shreshta>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/in_shreshta/photo.png>

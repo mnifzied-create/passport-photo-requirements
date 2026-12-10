@@ -1,12 +1,12 @@
 # Nigeria: passport, visa and ID photo requirements
 
-The photo rules of 2 Nigeria documents, each read on the issuing authority's own page. Last read 2026-11-05. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 2 Nigeria documents, each read on the issuing authority's own page. Last read 2026-12-07. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 ## Nigeria e-Visa (evisa.immigration.gov.ng) applicant photo upload
 
 - **File:** up to 999 KB
 - **Background:** white
-- **Rules read:** 2026-11-05
+- **Rules read:** 2026-12-07
 - **Official source:** <https://evisa.immigration.gov.ng/main.7e21c8995d415cf6ea53.js>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ng_visa>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ng_visa/photo.png>
@@ -16,7 +16,7 @@ The photo rules of 2 Nigeria documents, each read on the issuing authority's own
 - **Photo size:** 600 x 800 px
 - **File:** up to 1999 KB
 - **Background:** white
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-06
 - **Official source:** <https://passportintl.immigration.gov.ng/image-compliance>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ng_passport>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ng_passport/photo.png>

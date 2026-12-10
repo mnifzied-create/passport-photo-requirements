@@ -1,6 +1,6 @@
 # Philippines: passport, visa and ID photo requirements
 
-The photo rules of 4 Philippines documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 4 Philippines documents, each read on the issuing authority's own page. Last read 2026-12-04. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 [![Philippines passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/philippines/photo.png)](https://winphoto.io/id/country/philippines)
 
@@ -25,7 +25,7 @@ The photo rules of 4 Philippines documents, each read on the issuing authority's
 - **Photo size:** 3.5 cm x 4.5 cm (New York, Paris); some posts ask 2 x 2 in
 - **Background:** white
 - **Glasses:** not allowed
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-04
 - **Official source:** <https://newyorkpcg.org/pcgny/consular-services/visa/>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/ph_visa>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/ph_visa/photo.png>

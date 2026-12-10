@@ -1,6 +1,6 @@
 # Austria: passport, visa and ID photo requirements
 
-The photo rules of 4 Austria documents, each read on the issuing authority's own page. Last read 2026-11-18. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 4 Austria documents, each read on the issuing authority's own page. Last read 2026-12-04. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 [![Austria passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/austria/photo.png)](https://winphoto.io/id/country/austria)
 
@@ -19,7 +19,7 @@ The photo rules of 4 Austria documents, each read on the issuing authority's own
 - **Photo size:** 35 mm wide x 45 mm high
 - **Background:** plain light colour, ideally grey (medium grey behind light hair, light grey behind dark hair); no pattern, no shadows, enough contrast with face and hair
 - **Glasses:** allowed with no tint and no glare
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://www.bmi.gv.at/607/passbild_kriterien.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/at_passport>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/at_passport/photo.png>
@@ -29,7 +29,7 @@ The photo rules of 4 Austria documents, each read on the issuing authority's own
 - **Photo size:** 35 mm wide x 45 mm high
 - **Background:** plain light colour, ideally grey (medium grey behind light hair, light grey behind dark hair); no pattern, no shadows, enough contrast with face and hair
 - **Glasses:** allowed with no tint and no glare
-- **Rules read:** 2026-11-15
+- **Rules read:** 2026-12-04
 - **Official source:** <https://www.bmi.gv.at/312_en/05/start.html>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/at_residence_permit>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/at_residence_permit/photo.png>
@@ -39,7 +39,7 @@ The photo rules of 4 Austria documents, each read on the issuing authority's own
 - **Photo size:** 35 mm wide x 45 mm high
 - **Background:** plain light colour, ideally grey (medium grey behind light hair, light grey behind dark hair); no pattern, enough contrast with face and hair
 - **Glasses:** allowed with no tint and no glare
-- **Rules read:** 2026-11-15
+- **Rules read:** 2026-12-04
 - **Official source:** <https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/visum_fuer_oesterreich/Seite.3550010>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/at_visa>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/at_visa/photo.png>

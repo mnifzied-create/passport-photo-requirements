@@ -16,7 +16,7 @@ The photo rules of 6 Australia documents, each read on the issuing authority's o
 - **File:** JPEG; 70–3500 KB
 - **Background:** neutral or light grey, contrasting with the face; no shadows on the background
 - **Glasses:** not allowed
-- **Rules read:** 2026-11-04
+- **Rules read:** 2026-12-03
 - **Official source:** <https://immi.homeaffairs.gov.au/citizenship/photo-requirements-for-citizenship-applications>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/au_citizenship>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/au_citizenship/photo.png>

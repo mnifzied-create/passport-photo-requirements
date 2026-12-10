@@ -1,6 +1,6 @@
 # South Korea: passport, visa and ID photo requirements
 
-The photo rules of 7 South Korea documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 7 South Korea documents, each read on the issuing authority's own page. Last read 2026-12-05. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 [![South Korea passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/south-korea/photo.png)](https://winphoto.io/id/country/south-korea)
 
@@ -15,7 +15,7 @@ The photo rules of 7 South Korea documents, each read on the issuing authority's
 
 ## South Korea K-ETA (Korea Electronic Travel Authorization) face photo
 
-- **Rules read:** 2026-12-03
+- **Rules read:** 2026-12-05
 - **Official source:** <https://www.k-eta.go.kr/portal/board/viewboardlist.do?tmpltNm=faq2&category=&keyWord=&pageIndex=4&locale=EN>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/kr_keta>
 

@@ -1,6 +1,6 @@
 # United States: passport, visa and ID photo requirements
 
-The photo rules of 22 United States documents, each read on the issuing authority's own page. Last read 2026-12-03. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
+The photo rules of 24 United States documents, each read on the issuing authority's own page. Last read 2026-12-09. Part of [Passport, visa and ID photo requirements](../README.md), by [WinPhoto ID](https://winphoto.io/id).
 
 [![United States passport, visa and ID photo sizes in one chart](https://winphoto.io/id/country/united-states/photo.png)](https://winphoto.io/id/country/united-states)
 
@@ -60,6 +60,14 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_dv_lottery_child>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_dv_lottery_child/photo.png>
 
+## ERAS residency application photo (MyERAS portal, uploaded by U.S. medical graduates)
+
+- **File:** JPEG, PNG; up to 150 KB
+- **Rules read:** 2026-12-09
+- **Official source:** <https://students-residents.aamc.org/applying-residencies-eras/publication-chapters/photo>
+- **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_eras>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_eras/photo.png>
+
 ## ESTA (Visa Waiver Program travel authorization), selfie
 
 - **Rules read:** 2026-12-02
@@ -80,6 +88,17 @@ The photo rules of 22 United States documents, each read on the issuing authorit
 - **Official source:** <https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf>
 - **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_i485>
 - **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_i485/photo.png>
+
+## LSAT registration photo (Law School Admission Council, uploaded to your LSAC JD Services account; prints on the admission ticket)
+
+- **Photo size:** 195 x 195 px
+- **File:** JPEG, PNG, GIF
+- **Background:** plain, not obscuring your identity
+- **Glasses:** allowed with no tint and no glare
+- **Rules read:** 2026-12-07
+- **Official source:** <https://www.lsac.org/lsat/lsat-photo-requirements>
+- **Quoted rules and a free check of your own photo:** <https://winphoto.io/id/us_lsat>
+- **Size chart (PNG, free to use with a link):** <https://winphoto.io/id/us_lsat/photo.png>
 
 ## Petition for Alien Fiancé(e), Form I-129F (K-1 fiancé(e) or K-3 spouse) photos of the petitioner and the beneficiary
 
